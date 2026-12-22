@@ -1,0 +1,291 @@
+{
+  "version": "2026-12-22",
+  "required_phases": [
+    "trigger",
+    "preparation",
+    "detection_analysis",
+    "containment",
+    "evidence_preservation",
+    "eradication",
+    "recovery",
+    "notification",
+    "post_incident_review"
+  ],
+  "playbooks": [
+    {
+      "id": "PB-01",
+      "title": "Web shell and server compromise",
+      "steps": [
+        {
+          "phase": "trigger",
+          "action": "Unauthorised JSP/PHP file, unexpected command execution, or new privileged account on an internet-facing server",
+          "owner": "SOC Analyst",
+          "source_key": "bgd_cirt_web_compromise_dec_2026"
+        },
+        {
+          "phase": "preparation",
+          "action": "Keep network diagrams, hardware inventory, logging details and contact lists ready for incident time",
+          "owner": "Incident Lead",
+          "source_key": "bgd_cirt_gov_practices_2024"
+        },
+        {
+          "phase": "detection_analysis",
+          "action": "Inspect web directories, SSH authorized_keys, cron, systemd services, authentication modules and sudoers for unauthorised changes",
+          "owner": "SOC Analyst",
+          "source_key": "bgd_cirt_web_compromise_dec_2026"
+        },
+        {
+          "phase": "containment",
+          "action": "Isolate the affected system where operationally feasible and investigate connected systems",
+          "owner": "Systems Administrator",
+          "source_key": "bgd_cirt_web_compromise_dec_2026"
+        },
+        {
+          "phase": "evidence_preservation",
+          "action": "Capture volatile data in SP 800-86 order, then hash and image disks before change; log custody",
+          "owner": "Forensic Examiner",
+          "source_key": "nist_sp_800_86"
+        },
+        {
+          "phase": "eradication",
+          "action": "Remove unauthorised accounts and persistence; reset exposed credentials and keys from a known-clean environment",
+          "owner": "Systems Administrator",
+          "source_key": "bgd_cirt_web_compromise_dec_2026"
+        },
+        {
+          "phase": "recovery",
+          "action": "Rebuild root-compromised hosts from trusted media and restore data from verified clean backups",
+          "owner": "Systems Administrator",
+          "source_key": "bgd_cirt_web_compromise_dec_2026"
+        },
+        {
+          "phase": "notification",
+          "action": "Coordinate reporting as required by laws, regulations or policies; apply every matching regulatory clock",
+          "owner": "Legal/Compliance",
+          "source_key": "nist_sp_800_61_r3"
+        },
+        {
+          "phase": "post_incident_review",
+          "action": "Answer the post-incident review questions (a)-(k) and incorporate lessons learned into response plans",
+          "owner": "CISO",
+          "source_key": "bb_csf_2026"
+        }
+      ]
+    },
+    {
+      "id": "PB-02",
+      "title": "Ransomware",
+      "steps": [
+        {
+          "phase": "trigger",
+          "action": "Encrypted files, ransom note, or mass file renaming on endpoints or shares",
+          "owner": "SOC Analyst",
+          "source_key": "bgd_cirt_ransomware_guideline"
+        },
+        {
+          "phase": "preparation",
+          "action": "Keep 3-2-1 backups with an offline or off-site copy and test restoration regularly",
+          "owner": "Systems Administrator",
+          "source_key": "bgd_cirt_ransomware_guideline"
+        },
+        {
+          "phase": "detection_analysis",
+          "action": "Determine scope and magnitude: number and type of infected devices and what data was encrypted",
+          "owner": "Incident Lead",
+          "source_key": "bgd_cirt_ransomware_guideline"
+        },
+        {
+          "phase": "containment",
+          "action": "Disconnect and isolate infected systems, quarantine the affected LAN, disable shared drives holding critical data, issue an organisation-wide alert",
+          "owner": "Systems Administrator",
+          "source_key": "bgd_cirt_ransomware_guideline"
+        },
+        {
+          "phase": "evidence_preservation",
+          "action": "Before any shutdown, decide using pre-documented criteria whether volatile evidence must be captured first",
+          "owner": "Forensic Examiner",
+          "source_key": "nist_sp_800_86"
+        },
+        {
+          "phase": "eradication",
+          "action": "Identify the ransomware type and version, check for a public decryption tool, and run root cause analysis on the entry vector",
+          "owner": "Forensic Examiner",
+          "source_key": "bgd_cirt_ransomware_guideline"
+        },
+        {
+          "phase": "recovery",
+          "action": "Reconnect progressively and restore from unaffected offline backups by service priority; after a clean rebuild reset all passwords and enable 2FA",
+          "owner": "Systems Administrator",
+          "source_key": "bgd_cirt_ransomware_guideline"
+        },
+        {
+          "phase": "notification",
+          "action": "Apply every regulatory clock that matches the sector and data involved; paying a ransom does not guarantee data return",
+          "owner": "Legal/Compliance",
+          "source_key": "bb_csf_2026"
+        },
+        {
+          "phase": "post_incident_review",
+          "action": "Record the ransomware TTPs per MITRE ATT&CK and feed lessons into plans and training",
+          "owner": "CISO",
+          "source_key": "bgd_cirt_gov_practices_2024"
+        }
+      ]
+    },
+    {
+      "id": "PB-03",
+      "title": "Cloud identity attack: password spraying and mailbox access",
+      "steps": [
+        {
+          "phase": "trigger",
+          "action": "Repeated authentication failures across many Microsoft 365/OWA accounts from common infrastructure, or success after failures",
+          "owner": "SOC Analyst",
+          "source_key": "bgd_cirt_caspian_raven_dec_2026"
+        },
+        {
+          "phase": "preparation",
+          "action": "Require multi-factor authentication for cloud access",
+          "owner": "Systems Administrator",
+          "source_key": "bb_cloud_guideline_2023"
+        },
+        {
+          "phase": "detection_analysis",
+          "action": "Review sign-ins from unusual locations, devices or user agents and mailbox-access activity; hunt WINWORD.EXE spawning command interpreters",
+          "owner": "SOC Analyst",
+          "source_key": "bgd_cirt_caspian_raven_dec_2026"
+        },
+        {
+          "phase": "containment",
+          "action": "Quarantine affected endpoints or move them to an isolated remediation network",
+          "owner": "Systems Administrator",
+          "source_key": "nist_sp_800_61_r3"
+        },
+        {
+          "phase": "evidence_preservation",
+          "action": "Collect authentication and mailbox audit logs and preserve their integrity and provenance",
+          "owner": "Forensic Examiner",
+          "source_key": "nist_sp_800_61_r3"
+        },
+        {
+          "phase": "eradication",
+          "action": "Disable breached user accounts and identify and mitigate all exploited weaknesses",
+          "owner": "Systems Administrator",
+          "source_key": "nist_sp_800_61_r3"
+        },
+        {
+          "phase": "recovery",
+          "action": "Change passwords, restore normal operations and confirm systems function normally",
+          "owner": "Systems Administrator",
+          "source_key": "nist_sp_800_61_r3"
+        },
+        {
+          "phase": "notification",
+          "action": "Coordinate reporting as required by laws, regulations or policies; apply every matching regulatory clock",
+          "owner": "Legal/Compliance",
+          "source_key": "nist_sp_800_61_r3"
+        },
+        {
+          "phase": "post_incident_review",
+          "action": "Share cybersecurity information through BGD CIRT and Bangladesh Bank",
+          "owner": "CISO",
+          "source_key": "bb_csf_2026"
+        }
+      ]
+    },
+    {
+      "id": "PB-04",
+      "title": "Holiday-period phishing and credential theft",
+      "steps": [
+        {
+          "phase": "trigger",
+          "action": "User report or mail-filter alert for lures disguised as holiday greetings, financial notifications, government announcements or HR/payroll updates",
+          "owner": "SOC Analyst",
+          "source_key": "bgd_cirt_holiday_mar_2026"
+        },
+        {
+          "phase": "preparation",
+          "action": "Maintain heightened monitoring through extended holiday periods",
+          "owner": "CISO",
+          "source_key": "bgd_cirt_holiday_mar_2026"
+        },
+        {
+          "phase": "detection_analysis",
+          "action": "Look for indicators of compromise on the targeted users' accounts and devices and on other potential targets",
+          "owner": "SOC Analyst",
+          "source_key": "nist_sp_800_61_r3"
+        },
+        {
+          "phase": "containment",
+          "action": "Quarantine malware and move affected endpoints to an isolated remediation network",
+          "owner": "Systems Administrator",
+          "source_key": "nist_sp_800_61_r3"
+        },
+        {
+          "phase": "evidence_preservation",
+          "action": "Compute and record the SHA-256 digest of the original message and any attachment before analysis",
+          "owner": "Forensic Examiner",
+          "source_key": "nist_fips_180_4"
+        },
+        {
+          "phase": "eradication",
+          "action": "Delete malware and disable breached user accounts",
+          "owner": "Systems Administrator",
+          "source_key": "nist_sp_800_61_r3"
+        },
+        {
+          "phase": "recovery",
+          "action": "Change passwords and confirm affected systems function normally",
+          "owner": "Systems Administrator",
+          "source_key": "nist_sp_800_61_r3"
+        },
+        {
+          "phase": "notification",
+          "action": "Coordinate reporting as required by laws, regulations or policies; apply every matching regulatory clock",
+          "owner": "Legal/Compliance",
+          "source_key": "nist_sp_800_61_r3"
+        },
+        {
+          "phase": "post_incident_review",
+          "action": "Incorporate lessons learned into future response activities and training",
+          "owner": "CISO",
+          "source_key": "bgd_cirt_gov_practices_2024"
+        }
+      ]
+    }
+  ],
+  "notification_regimes": [
+    {
+      "id": "BB-72H",
+      "applies_to": [
+        "FIN"
+      ],
+      "anchor": "occurred_at",
+      "hours": 72,
+      "recipient": "Internal and external stakeholders incl. BGD-CIRT and Bangladesh Bank",
+      "source_key": "bb_csf_2026",
+      "clause": "8.1.2.1"
+    },
+    {
+      "id": "CIRT-6H",
+      "applies_to": [
+        "GOV"
+      ],
+      "anchor": "noticed_at",
+      "hours": 6,
+      "recipient": "BGD e-GOV CIRT",
+      "source_key": "bgd_cirt_gov_practices_2024",
+      "clause": "15.2"
+    },
+    {
+      "id": "PDPA-S20",
+      "applies_to": [
+        "ANY_PERSONAL_DATA"
+      ],
+      "anchor": "regulations",
+      "hours": null,
+      "recipient": "National Data Management Authority",
+      "source_key": "bd_pdpa_2026",
+      "clause": "s.20(1)"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "case_id": "CASE-2026-BD-0007",
+  "items": [
+    {
+      "evidence_id": "EV-01",
+      "path": "evidence/web01-access.log",
+      "sha256": "492d53fd3e9f737b64824034fdd24ac9a4388ba4305bea49d4732002e0da4d71",
+      "acquired_by": "analyst.rahim",
+      "acquired_at": "2026-12-16T10:05:00+06:00",
+      "custody": [
+        {
+          "at": "2026-12-16T10:20:00+06:00",
+          "from": "analyst.rahim",
+          "to": "evidence.locker",
+          "action": "sealed and stored"
+        },
+        {
+          "at": "2026-12-17T09:00:00+06:00",
+          "from": "evidence.locker",
+          "to": "examiner.nusrat",
+          "action": "checked out for examination"
+        }
+      ]
+    },
+    {
+      "evidence_id": "EV-02",
+      "path": "evidence/img_cache.php.txt",
+      "sha256": "67d679244f029c170a36362a8142e3fb32d44ed4ff05d053cca1d204be0d560b",
+      "acquired_by": "analyst.rahim",
+      "acquired_at": "2026-12-16T10:12:00+06:00",
+      "custody": [
+        {
+          "at": "2026-12-16T10:25:00+06:00",
+          "from": "analyst.rahim",
+          "to": "evidence.locker",
+          "action": "sealed and stored"
+        },
+        {
+          "at": "2026-12-17T11:30:00+06:00",
+          "from": "examiner.nusrat",
+          "to": "vendor.malware.lab",
+          "action": "sent for malware analysis"
+        }
+      ]
+    },
+    {
+      "evidence_id": "EV-03",
+      "path": "evidence/mem-web01.raw.txt",
+      "sha256": "2cf54fb6564f12a80f84b6ff7c1f381d2902694977c38c2fd2f7c6f7ba5ef22e",
+      "acquired_by": "analyst.rahim",
+      "acquired_at": "2026-12-16T09:57:00+06:00",
+      "custody": [
+        {
+          "at": "2026-12-16T10:30:00+06:00",
+          "from": "analyst.rahim",
+          "to": "evidence.locker",
+          "action": "sealed and stored"
+        }
+      ]
+    }
+  ],
+  "volatile_collection": [
+    {
+      "artifact": "network_connections",
+      "at": "2026-12-16T09:51:00+06:00"
+    },
+    {
+      "artifact": "contents_of_memory",
+      "at": "2026-12-16T09:53:00+06:00"
+    },
+    {
+      "artifact": "login_sessions",
+      "at": "2026-12-16T09:58:30+06:00"
+    },
+    {
+      "artifact": "running_processes",
+      "at": "2026-12-16T09:59:00+06:00"
+    },
+    {
+      "artifact": "open_files",
+      "at": "2026-12-16T10:00:00+06:00"
+    },
+    {
+      "artifact": "network_configuration",
+      "at": "2026-12-16T10:01:00+06:00"
+    },
+    {
+      "artifact": "os_time",
+      "at": "2026-12-16T10:02:00+06:00"
+    }
+  ]
+}

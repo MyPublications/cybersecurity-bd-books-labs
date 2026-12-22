@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Eid-ul-Fitr HR Payroll & Bonus Notice",
+    "cues": 5,
+    "e1_workplace_process": 6,
+    "e2_workplace_relevance": 6,
+    "e3_external_events": 8,
+    "e4_consequences": 6,
+    "e5_prior_training": 2
+  },
+  {
+    "name": "MFS Agent Account Verification Lure",
+    "cues": 10,
+    "e1_workplace_process": 6,
+    "e2_workplace_relevance": 6,
+    "e3_external_events": 2,
+    "e4_consequences": 6,
+    "e5_prior_training": 4
+  },
+  {
+    "name": "Generic International Lottery Claim",
+    "cues": 16,
+    "e1_workplace_process": 0,
+    "e2_workplace_relevance": 0,
+    "e3_external_events": 0,
+    "e4_consequences": 2,
+    "e5_prior_training": 6
+  }
+]

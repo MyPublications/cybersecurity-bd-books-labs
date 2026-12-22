@@ -1,0 +1,471 @@
+{
+  "version": "2026-12-22",
+  "sectors": {
+    "FIN": "Banks, NBFIs, MFS and payment providers (Bangladesh Bank regulated)",
+    "GOV": "Ministries, divisions, departments and public/autonomous entities",
+    "CII": "Critical Information Infrastructure operators",
+    "SME": "Small and medium enterprises, NGOs and schools",
+    "DAT": "All data fiduciaries processing personal data"
+  },
+  "items": [
+    {
+      "id": "FIN-01",
+      "sector": "FIN",
+      "csf_function": "GV",
+      "control": "Constitute a Cyber Incident Response Team with CIML, CIMC, IRTL and IRTM roles and an emergency contact list",
+      "source_key": "bb_csf_2026",
+      "clause": "Section 2.5",
+      "pdf_page": "21"
+    },
+    {
+      "id": "FIN-02",
+      "sector": "FIN",
+      "csf_function": "PR",
+      "control": "Secure all individual non-console administrative access and all remote access with multi-factor authentication",
+      "source_key": "bb_csf_2026",
+      "clause": "4.1.2.12",
+      "pdf_page": "33"
+    },
+    {
+      "id": "FIN-03",
+      "sector": "FIN",
+      "csf_function": "PR",
+      "control": "Implement SPF, DKIM and DMARC on organisational email domains",
+      "source_key": "bb_csf_2026",
+      "clause": "4.1.3.20",
+      "pdf_page": "34"
+    },
+    {
+      "id": "FIN-04",
+      "sector": "FIN",
+      "csf_function": "PR",
+      "control": "Install vendor-supplied critical security patches within one month of release",
+      "source_key": "bb_csf_2026",
+      "clause": "4.1.4.12",
+      "pdf_page": "36"
+    },
+    {
+      "id": "FIN-05",
+      "sector": "FIN",
+      "csf_function": "PR",
+      "control": "Maintain the 3-2-1 backup rule: three copies, two media, one off-premises",
+      "source_key": "bb_csf_2026",
+      "clause": "4.1.5.24",
+      "pdf_page": "38"
+    },
+    {
+      "id": "FIN-06",
+      "sector": "FIN",
+      "csf_function": "PR",
+      "control": "Synchronise clocks of all information processing systems to an agreed accurate time source",
+      "source_key": "bb_csf_2026",
+      "clause": "3.1.9.6",
+      "pdf_page": "30"
+    },
+    {
+      "id": "FIN-07",
+      "sector": "FIN",
+      "csf_function": "PR",
+      "control": "Revoke access rights within 24 hours (maximum 5 working days) of separation",
+      "source_key": "bb_csf_2026",
+      "clause": "5.1.2.27",
+      "pdf_page": "43"
+    },
+    {
+      "id": "FIN-08",
+      "sector": "FIN",
+      "csf_function": "ID",
+      "control": "Conduct regular vulnerability assessments, including SQL injection and XSS testing of web applications",
+      "source_key": "bb_csf_2026",
+      "clause": "4.1.8.12",
+      "pdf_page": "40"
+    },
+    {
+      "id": "FIN-09",
+      "sector": "FIN",
+      "csf_function": "DE",
+      "control": "Configure detailed audit logging on sensitive-data assets: event source, date, username, timestamp, source and destination addresses",
+      "source_key": "bb_csf_2026",
+      "clause": "5.1.2.4",
+      "pdf_page": "42"
+    },
+    {
+      "id": "FIN-10",
+      "sector": "FIN",
+      "csf_function": "DE",
+      "control": "Review security events and critical security-system logs at least daily",
+      "source_key": "bb_csf_2026",
+      "clause": "6.1.3.17",
+      "pdf_page": "48"
+    },
+    {
+      "id": "FIN-11",
+      "sector": "FIN",
+      "csf_function": "RS",
+      "control": "Ensure incident impact is understood, forensics are performed and incidents are categorised per the response plan",
+      "source_key": "bb_csf_2026",
+      "clause": "6.1.3.3",
+      "pdf_page": "46"
+    },
+    {
+      "id": "FIN-12",
+      "sector": "FIN",
+      "csf_function": "RS",
+      "control": "Report critical cyber incidents to internal and external stakeholders, including BGD-CIRT and Bangladesh Bank, within 72 hours of occurrence",
+      "source_key": "bb_csf_2026",
+      "clause": "8.1.2.1",
+      "pdf_page": "54"
+    },
+    {
+      "id": "FIN-13",
+      "sector": "FIN",
+      "csf_function": "RC",
+      "control": "Incorporate lessons learned into recovery plans",
+      "source_key": "bb_csf_2026",
+      "clause": "7.1.2.2",
+      "pdf_page": "51"
+    },
+    {
+      "id": "FIN-14",
+      "sector": "FIN",
+      "csf_function": "PR",
+      "control": "Do not host customers' financial or other sensitive data in a cross-border public cloud without prior Bangladesh Bank approval",
+      "source_key": "bb_cloud_guideline_2023",
+      "clause": "2.3.1.2",
+      "pdf_page": "15"
+    },
+    {
+      "id": "FIN-15",
+      "sector": "FIN",
+      "csf_function": "DE",
+      "control": "Require the cloud service provider to retain logs for at least 2 years",
+      "source_key": "bb_cloud_guideline_2023",
+      "clause": "4.6.3",
+      "pdf_page": "21"
+    },
+    {
+      "id": "GOV-01",
+      "sector": "GOV",
+      "csf_function": "GV",
+      "control": "Nominate a CISO and share the CISO's contact details with BGD e-GOV CIRT and NCERT",
+      "source_key": "bgd_cirt_gov_practices_2024",
+      "clause": "6.1",
+      "pdf_page": "6"
+    },
+    {
+      "id": "GOV-02",
+      "sector": "GOV",
+      "csf_function": "GV",
+      "control": "Establish a dedicated cybersecurity team separate from IT operations and infrastructure",
+      "source_key": "bgd_cirt_gov_practices_2024",
+      "clause": "6.3",
+      "pdf_page": "6"
+    },
+    {
+      "id": "GOV-03",
+      "sector": "GOV",
+      "csf_function": "ID",
+      "control": "Run internal security audits at least every six months and third-party audits annually",
+      "source_key": "bgd_cirt_gov_practices_2024",
+      "clause": "6.4",
+      "pdf_page": "6"
+    },
+    {
+      "id": "GOV-04",
+      "sector": "GOV",
+      "csf_function": "DE",
+      "control": "Enable logging on all network devices, integrate perimeter and endpoint logs with a SIEM, and retain logs for at least 180 days",
+      "source_key": "bgd_cirt_gov_practices_2024",
+      "clause": "7.5.5",
+      "pdf_page": "9"
+    },
+    {
+      "id": "GOV-05",
+      "sector": "GOV",
+      "csf_function": "PR",
+      "control": "Change all default credentials and configurations on initial installation",
+      "source_key": "bgd_cirt_gov_practices_2024",
+      "clause": "7.5.10",
+      "pdf_page": "9"
+    },
+    {
+      "id": "GOV-06",
+      "sector": "GOV",
+      "csf_function": "PR",
+      "control": "Mandate multi-factor authentication for remote access",
+      "source_key": "bgd_cirt_gov_practices_2024",
+      "clause": "8.10.3",
+      "pdf_page": "16"
+    },
+    {
+      "id": "GOV-07",
+      "sector": "GOV",
+      "csf_function": "PR",
+      "control": "Require complex passwords of at least 8 characters, and at least 15 characters for database accounts",
+      "source_key": "bgd_cirt_gov_practices_2024",
+      "clause": "8.8.3; 11.3.7",
+      "pdf_page": "15; 22"
+    },
+    {
+      "id": "GOV-08",
+      "sector": "GOV",
+      "csf_function": "PR",
+      "control": "Keep backups physically separate from servers and maintain encrypted offline backups of critical systems",
+      "source_key": "bgd_cirt_gov_practices_2024",
+      "clause": "10.3.5; 11.1.17",
+      "pdf_page": "19; 20"
+    },
+    {
+      "id": "GOV-09",
+      "sector": "GOV",
+      "csf_function": "PR",
+      "control": "Deliver awareness training at induction and to all employees every 6 months",
+      "source_key": "bgd_cirt_gov_practices_2024",
+      "clause": "12.1.3",
+      "pdf_page": "23"
+    },
+    {
+      "id": "GOV-10",
+      "sector": "GOV",
+      "csf_function": "PR",
+      "control": "Patch at regular intervals or as soon as critical patches are available",
+      "source_key": "bgd_cirt_gov_practices_2024",
+      "clause": "14.6.1",
+      "pdf_page": "26"
+    },
+    {
+      "id": "GOV-11",
+      "sector": "GOV",
+      "csf_function": "RS",
+      "control": "Report cybersecurity incidents to BGD e-GOV CIRT within 6 hours of noticing them",
+      "source_key": "bgd_cirt_gov_practices_2024",
+      "clause": "15.2",
+      "pdf_page": "27"
+    },
+    {
+      "id": "GOV-12",
+      "sector": "GOV",
+      "csf_function": "RS",
+      "control": "Document incident handling procedures that forbid tampering with evidence or unauthorised forensics",
+      "source_key": "bgd_cirt_gov_practices_2024",
+      "clause": "15.3",
+      "pdf_page": "27"
+    },
+    {
+      "id": "GOV-13",
+      "sector": "GOV",
+      "csf_function": "RS",
+      "control": "Include in the incident response plan the steps needed to ensure the integrity of evidence",
+      "source_key": "bgd_gobism_2016",
+      "clause": "8.6 Mandatory Control 1",
+      "pdf_page": "36"
+    },
+    {
+      "id": "GOV-14",
+      "sector": "GOV",
+      "csf_function": "RS",
+      "control": "Have the ITSM report significant information security incidents to the BCC",
+      "source_key": "bgd_gobism_2016",
+      "clause": "10.2 Mandatory Control 3",
+      "pdf_page": "44"
+    },
+    {
+      "id": "GOV-15",
+      "sector": "GOV",
+      "csf_function": "RC",
+      "control": "Hold a lessons-learned meeting after a major incident and feed results into training",
+      "source_key": "bgd_cirt_gov_practices_2024",
+      "clause": "15.1",
+      "pdf_page": "27"
+    },
+    {
+      "id": "CII-01",
+      "sector": "CII",
+      "csf_function": "GV",
+      "control": "Confirm whether the system is declared Critical Information Infrastructure and which protection guideline applies",
+      "source_key": "dsa_cii_guideline_2021",
+      "clause": "s.1(2)",
+      "pdf_page": "page summary"
+    },
+    {
+      "id": "CII-02",
+      "sector": "CII",
+      "csf_function": "PR",
+      "control": "Close TCP 3389, 445, 135 and 139 where not required, or confine them to restricted networks",
+      "source_key": "bgd_cirt_ransomware_guideline",
+      "clause": "Prevention checklist",
+      "pdf_page": "6"
+    },
+    {
+      "id": "CII-03",
+      "sector": "CII",
+      "csf_function": "PR",
+      "control": "Disable Microsoft Office macros and restrict PowerShell use",
+      "source_key": "bgd_cirt_ransomware_guideline",
+      "clause": "Prevention checklist",
+      "pdf_page": "6"
+    },
+    {
+      "id": "CII-04",
+      "sector": "CII",
+      "csf_function": "ID",
+      "control": "Audit MSP accounts, roles and privileges at least every three months and avoid shared accounts",
+      "source_key": "bgd_cirt_ransomware_guideline",
+      "clause": "MSP measures",
+      "pdf_page": "7"
+    },
+    {
+      "id": "CII-05",
+      "sector": "CII",
+      "csf_function": "PR",
+      "control": "Keep 3-2-1 backups with an offline or off-site copy and test restoration regularly",
+      "source_key": "bgd_cirt_ransomware_guideline",
+      "clause": "Backup measures",
+      "pdf_page": "8"
+    },
+    {
+      "id": "CII-06",
+      "sector": "CII",
+      "csf_function": "DE",
+      "control": "Maintain heightened monitoring during extended holiday periods such as Eid",
+      "source_key": "bgd_cirt_holiday_mar_2026",
+      "clause": "Advisory",
+      "pdf_page": "web"
+    },
+    {
+      "id": "CII-07",
+      "sector": "CII",
+      "csf_function": "ID",
+      "control": "Collect OT forensic baseline snapshots as part of routine operations",
+      "source_key": "nist_ir_8428",
+      "clause": "2.2.2.4",
+      "pdf_page": "13"
+    },
+    {
+      "id": "CII-08",
+      "sector": "CII",
+      "csf_function": "RS",
+      "control": "Prefer offline lab forensics for OT and run online forensics only under safety supervision",
+      "source_key": "nist_ir_8428",
+      "clause": "2.2.2.3",
+      "pdf_page": "13"
+    },
+    {
+      "id": "CII-09",
+      "sector": "CII",
+      "csf_function": "RC",
+      "control": "Restore progressively from unaffected offline backups by service priority, then reset all passwords",
+      "source_key": "bgd_cirt_ransomware_guideline",
+      "clause": "Response checklist",
+      "pdf_page": "9"
+    },
+    {
+      "id": "SME-01",
+      "sector": "SME",
+      "csf_function": "GV",
+      "control": "Document a Current Profile and a Target Profile against NIST CSF 2.0",
+      "source_key": "nist_sp_1300_smb",
+      "clause": "Profiles",
+      "pdf_page": "9"
+    },
+    {
+      "id": "SME-02",
+      "sector": "SME",
+      "csf_function": "PR",
+      "control": "Enable MFA on every account that offers it and adopt a password manager",
+      "source_key": "nist_sp_1300_smb",
+      "clause": "PR.AA-03",
+      "pdf_page": "5"
+    },
+    {
+      "id": "SME-03",
+      "sector": "SME",
+      "csf_function": "PR",
+      "control": "Change default manufacturer passwords",
+      "source_key": "nist_sp_1300_smb",
+      "clause": "PR.AA-01",
+      "pdf_page": "5"
+    },
+    {
+      "id": "SME-04",
+      "sector": "SME",
+      "csf_function": "PR",
+      "control": "Patch operating systems and software regularly, automatically where possible",
+      "source_key": "nist_sp_1300_smb",
+      "clause": "PR.PS-02",
+      "pdf_page": "5"
+    },
+    {
+      "id": "SME-05",
+      "sector": "SME",
+      "csf_function": "PR",
+      "control": "Take regular backups and test them",
+      "source_key": "nist_sp_1300_smb",
+      "clause": "PR.DS-11",
+      "pdf_page": "5"
+    },
+    {
+      "id": "SME-06",
+      "sector": "SME",
+      "csf_function": "ID",
+      "control": "Keep internet-facing systems free of known exploited vulnerabilities",
+      "source_key": "cisa_cpg_2_0",
+      "clause": "Selection criteria example",
+      "pdf_page": "6"
+    },
+    {
+      "id": "SME-07",
+      "sector": "SME",
+      "csf_function": "GV",
+      "control": "Adopt CIS Controls Implementation Group 1 (56 safeguards) as the first baseline",
+      "source_key": "cis_controls_v8",
+      "clause": "Implementation Groups",
+      "pdf_page": "14-15"
+    },
+    {
+      "id": "SME-08",
+      "sector": "SME",
+      "csf_function": "RS",
+      "control": "On suspected server compromise: isolate, preserve evidence, hunt persistence and reset credentials from a known-clean environment",
+      "source_key": "bgd_cirt_web_compromise_dec_2026",
+      "clause": "Compromise response",
+      "pdf_page": "web"
+    },
+    {
+      "id": "SME-09",
+      "sector": "SME",
+      "csf_function": "RC",
+      "control": "Rebuild root-compromised servers from trusted media and restore from verified clean backups",
+      "source_key": "bgd_cirt_web_compromise_dec_2026",
+      "clause": "Compromise response",
+      "pdf_page": "web"
+    },
+    {
+      "id": "DAT-01",
+      "sector": "DAT",
+      "csf_function": "GV",
+      "control": "Scale security measures to data volume and sensitivity, potential harm, processing extent, retention period and technology cost",
+      "source_key": "bd_pdpa_2026",
+      "clause": "s.17",
+      "pdf_page": "19-20"
+    },
+    {
+      "id": "DAT-02",
+      "sector": "DAT",
+      "csf_function": "ID",
+      "control": "Preserve personal-data processing records for at least 5 years",
+      "source_key": "bd_pdpa_2026",
+      "clause": "s.19",
+      "pdf_page": "20"
+    },
+    {
+      "id": "DAT-03",
+      "sector": "DAT",
+      "csf_function": "RS",
+      "control": "Notify the National Data Management Authority of personal-data breaches likely to cause significant harm",
+      "source_key": "bd_pdpa_2026",
+      "clause": "s.20(1)",
+      "pdf_page": "20"
+    }
+  ]
+}

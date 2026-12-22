@@ -1,0 +1,18 @@
+[
+  {
+    "rule_id": "DET-001",
+    "title": "Web server spawning shell or discovery command",
+    "attack_technique": "T1059.004",
+    "logsource_service": "process_audit",
+    "match_parent": ["www-data", "nginx", "apache2"],
+    "match_command_contains": ["whoami", "id", "uname", "/bin/sh", "nc -e"]
+  },
+  {
+    "rule_id": "DET-002",
+    "title": "Noisy internal discovery tool execution",
+    "attack_technique": "T1087",
+    "logsource_service": "process_audit",
+    "match_parent": [],
+    "match_command_contains": ["adfind", "sharphound", "bloodhound", "nltest"]
+  }
+]

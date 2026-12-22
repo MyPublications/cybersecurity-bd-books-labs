@@ -1,0 +1,149 @@
+{
+  "version": "2026-12-22",
+  "tools": [
+    {
+      "name": "check_hygiene.sh",
+      "chapter": "Ch. 1",
+      "csf_function": "ID",
+      "licence": "Book lab (Bash)",
+      "purpose": "Passive SPF, DMARC, TLS certificate and HTTP security-header audit of an authorised domain",
+      "lab_path": "labs/vol1-ch01-bd-threat-landscape",
+      "source_key": "bb_csf_2026"
+    },
+    {
+      "name": "phish_scale_scorer.py",
+      "chapter": "Ch. 2",
+      "csf_function": "PR",
+      "licence": "Book lab (Python stdlib)",
+      "purpose": "NIST Phish Scale difficulty scoring of simulated phishing templates",
+      "lab_path": "labs/vol1-ch02-awareness-outreach",
+      "source_key": "nist_tn_2276_phish_scale"
+    },
+    {
+      "name": "Gophish",
+      "chapter": "Ch. 2",
+      "csf_function": "PR",
+      "licence": "Open source",
+      "purpose": "Phishing-simulation framework for authorised awareness exercises",
+      "lab_path": "",
+      "source_key": "gophish_framework"
+    },
+    {
+      "name": "baseline_audit.py",
+      "chapter": "Ch. 3",
+      "csf_function": "PR",
+      "licence": "Book lab (Python stdlib)",
+      "purpose": "Read-only Linux baseline hygiene audit with weighted compliance score",
+      "lab_path": "labs/vol1-ch03-sector-baselines",
+      "source_key": "bb_csf_2026"
+    },
+    {
+      "name": "Lynis",
+      "chapter": "Ch. 3",
+      "csf_function": "PR",
+      "licence": "Open source (GPL)",
+      "purpose": "Security auditing and hardening checks for Linux and Unix hosts",
+      "lab_path": "",
+      "source_key": "cisofy_lynis"
+    },
+    {
+      "name": "soc_triage_sla.py",
+      "chapter": "Ch. 4",
+      "csf_function": "RS",
+      "licence": "Book lab (Python stdlib)",
+      "purpose": "MTTD, MTTR, 72-hour reporting compliance and 24/7 staffing floor",
+      "lab_path": "labs/vol1-ch04-soc-csirt-ops",
+      "source_key": "bb_csf_2026"
+    },
+    {
+      "name": "Wazuh",
+      "chapter": "Ch. 4, Ch. 6",
+      "csf_function": "DE",
+      "licence": "Open source (zero licence cost)",
+      "purpose": "Unified XDR and SIEM: log analysis, file integrity monitoring, vulnerability detection, active response",
+      "lab_path": "",
+      "source_key": "wazuh_platform"
+    },
+    {
+      "name": "firewall_policy_audit.py",
+      "chapter": "Ch. 5",
+      "csf_function": "PR",
+      "licence": "Book lab (Python stdlib)",
+      "purpose": "Deny-by-default, segmentation and TLS compliance audit of a JSON firewall policy",
+      "lab_path": "labs/vol1-ch05-defensive-arch",
+      "source_key": "nist_sp_800_41_r1"
+    },
+    {
+      "name": "detection_eval.py",
+      "chapter": "Ch. 6",
+      "csf_function": "DE",
+      "licence": "Book lab (Python stdlib)",
+      "purpose": "Precision, Recall, F1, FPR and telemetry-schema completeness for detection rules",
+      "lab_path": "labs/vol1-ch06-detection-telemetry",
+      "source_key": "nist_sp_800_92"
+    },
+    {
+      "name": "Sigma",
+      "chapter": "Ch. 6",
+      "csf_function": "DE",
+      "licence": "Open specification",
+      "purpose": "Vendor-agnostic YAML detection-rule format",
+      "lab_path": "",
+      "source_key": "sigma_spec_v2_1"
+    },
+    {
+      "name": "evidence_integrity.py",
+      "chapter": "Ch. 7",
+      "csf_function": "RS",
+      "licence": "Book lab (Python stdlib)",
+      "purpose": "SHA-256 re-verification, chain-of-custody continuity and volatile-collection order audit",
+      "lab_path": "labs/vol1-ch07-ir-digital-forensics",
+      "source_key": "nist_sp_800_86"
+    },
+    {
+      "name": "Autopsy",
+      "chapter": "Ch. 7",
+      "csf_function": "RS",
+      "licence": "Free",
+      "purpose": "Disk forensics GUI to The Sleuth Kit with timeline analysis, hash filtering and keyword search",
+      "lab_path": "",
+      "source_key": "autopsy_platform"
+    },
+    {
+      "name": "Volatility 3",
+      "chapter": "Ch. 7",
+      "csf_function": "RS",
+      "licence": "Open source",
+      "purpose": "Memory forensics framework for Linux, macOS and Windows images",
+      "lab_path": "",
+      "source_key": "volatility3_docs"
+    },
+    {
+      "name": "Velociraptor",
+      "chapter": "Ch. 7",
+      "csf_function": "RS",
+      "licence": "Open source",
+      "purpose": "Endpoint monitoring, digital forensics and response at scale",
+      "lab_path": "",
+      "source_key": "velociraptor_platform"
+    },
+    {
+      "name": "checklist_verifier.py",
+      "chapter": "App. A",
+      "csf_function": "GV",
+      "licence": "Book lab (Python stdlib)",
+      "purpose": "Sector checklist citation verifier and self-assessment scorer",
+      "lab_path": "labs/vol1-app-a-sector-checklists",
+      "source_key": "bgd_cirt_gov_practices_2024"
+    },
+    {
+      "name": "playbook_lint.py",
+      "chapter": "App. B",
+      "csf_function": "RS",
+      "licence": "Book lab (Python stdlib)",
+      "purpose": "Playbook linter and multi-regime notification-deadline calculator",
+      "lab_path": "labs/vol1-app-b-ir-playbooks",
+      "source_key": "nist_sp_800_61_r3"
+    }
+  ]
+}

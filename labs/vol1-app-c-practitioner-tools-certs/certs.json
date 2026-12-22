@@ -1,0 +1,74 @@
+{
+  "version": "2026-12-22",
+  "retirement_sources": {
+    "SEC+": "comptia_secplus_page",
+    "CYSA+": "comptia_cysa_page"
+  },
+  "certifications": [
+    {
+      "id": "BTL1",
+      "name": "Security Blue Team Blue Team Level 1",
+      "version": "BTL1v1 syllabus",
+      "questions": null,
+      "minutes": null,
+      "passing": "Practical exam",
+      "experience_years": 0,
+      "experience_note": "Recommended 0-2 years; no exam entry requirements",
+      "english_retirement": null,
+      "source_key": "sbt_btl1_page",
+      "volume1_focus": "Phishing analysis, threat intelligence, digital forensics, SIEM, incident response"
+    },
+    {
+      "id": "SSCP",
+      "name": "ISC2 Systems Security Certified Practitioner",
+      "version": "Outline effective Nov 2021",
+      "questions": 150,
+      "minutes": 240,
+      "passing": "700/1000",
+      "experience_years": 1,
+      "experience_note": "One year cumulative work experience (or Associate of ISC2 path)",
+      "english_retirement": null,
+      "source_key": "isc2_sscp_outline_2021",
+      "volume1_focus": "Domain 4 Incident Response and Recovery (14%)"
+    },
+    {
+      "id": "SEC+",
+      "name": "CompTIA Security+",
+      "version": "SY0-701 (V7)",
+      "questions": 90,
+      "minutes": 90,
+      "passing": "[VERIFY]",
+      "experience_years": 2,
+      "experience_note": "Recommended minimum 2 years IT administration with a security focus",
+      "english_retirement": "2027-06-11",
+      "source_key": "comptia_secplus_sy0_701",
+      "volume1_focus": "Domain 4.0 Security Operations (28%)"
+    },
+    {
+      "id": "CYSA+",
+      "name": "CompTIA Cybersecurity Analyst",
+      "version": "CS0-003 (V3)",
+      "questions": 85,
+      "minutes": 165,
+      "passing": "[VERIFY]",
+      "experience_years": 4,
+      "experience_note": "Recommended 4 years as IR or SOC analyst",
+      "english_retirement": "2026-12-22",
+      "source_key": "comptia_cysa_cs0_003",
+      "volume1_focus": "Domain 3.0 Incident Response and Management (20%)"
+    },
+    {
+      "id": "GCIH",
+      "name": "GIAC Certified Incident Handler",
+      "version": "Current GIAC page",
+      "questions": 106,
+      "minutes": 240,
+      "passing": "69%",
+      "experience_years": null,
+      "experience_note": "Not stated on the certification page",
+      "english_retirement": null,
+      "source_key": "giac_gcih",
+      "volume1_focus": "Incident Response and Cyber Investigation (PICERL and DAIR)"
+    }
+  ]
+}

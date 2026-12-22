@@ -1,0 +1,83 @@
+{
+  "policy_name": "Dhaka Regional Bank — Core Perimeter & Internal Zones (Fictional)",
+  "zones": ["INTERNET", "DMZ", "APP", "DATA", "MGMT"],
+  "rules": [
+    {
+      "rule_id": "FW-001",
+      "src_zone": "INTERNET",
+      "dst_zone": "DMZ",
+      "protocol": "TCP",
+      "port": 443,
+      "action": "ALLOW",
+      "tls_min_version": "1.3",
+      "justification": "Public internet banking WAF ingress",
+      "last_reviewed_days": 30
+    },
+    {
+      "rule_id": "FW-002",
+      "src_zone": "DMZ",
+      "dst_zone": "APP",
+      "protocol": "TCP",
+      "port": 8443,
+      "action": "ALLOW",
+      "tls_min_version": "1.2",
+      "justification": "Reverse proxy to core API tier",
+      "last_reviewed_days": 45
+    },
+    {
+      "rule_id": "FW-003",
+      "src_zone": "APP",
+      "dst_zone": "DATA",
+      "protocol": "TCP",
+      "port": 5432,
+      "action": "ALLOW",
+      "tls_min_version": "1.2",
+      "justification": "Core API to PostgreSQL primary",
+      "last_reviewed_days": 60
+    },
+    {
+      "rule_id": "FW-004",
+      "src_zone": "INTERNET",
+      "dst_zone": "APP",
+      "protocol": "TCP",
+      "port": 3389,
+      "action": "ALLOW",
+      "tls_min_version": "1.0",
+      "justification": "",
+      "last_reviewed_days": 140
+    },
+    {
+      "rule_id": "FW-005",
+      "src_zone": "DMZ",
+      "dst_zone": "DATA",
+      "protocol": "TCP",
+      "port": 23,
+      "action": "ALLOW",
+      "tls_min_version": null,
+      "justification": "Legacy batch script access",
+      "last_reviewed_days": 210
+    },
+    {
+      "rule_id": "FW-006",
+      "src_zone": "MGMT",
+      "dst_zone": "APP",
+      "protocol": "TCP",
+      "port": 22,
+      "action": "ALLOW",
+      "tls_min_version": null,
+      "justification": "Bastion SSH administration",
+      "last_reviewed_days": 20
+    },
+    {
+      "rule_id": "FW-999",
+      "src_zone": "ANY",
+      "dst_zone": "ANY",
+      "protocol": "ANY",
+      "port": 0,
+      "action": "DENY",
+      "tls_min_version": null,
+      "justification": "Explicit default-deny catch-all",
+      "last_reviewed_days": 20
+    }
+  ]
+}

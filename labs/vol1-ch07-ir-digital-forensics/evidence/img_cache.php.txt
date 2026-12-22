@@ -1,0 +1,3 @@
+FICTIONAL TRAINING ARTIFACT - INERT TEXT, NOT EXECUTABLE.
+Represents a web shell recovered from /var/www/html/upload/img_cache.php on host web01.
+Original content replaced with this placeholder for safe teaching use.

@@ -1,0 +1,20 @@
+{
+  "organisation": "Fictional district-level government office (teaching example)",
+  "answers": {
+    "GOV-01": "yes",
+    "GOV-02": "no",
+    "GOV-03": "partial",
+    "GOV-04": "partial",
+    "GOV-05": "yes",
+    "GOV-06": "no",
+    "GOV-07": "yes",
+    "GOV-08": "partial",
+    "GOV-09": "no",
+    "GOV-10": "partial",
+    "GOV-11": "yes",
+    "GOV-12": "no",
+    "GOV-13": "no",
+    "GOV-14": "yes",
+    "GOV-15": "no"
+  }
+}
