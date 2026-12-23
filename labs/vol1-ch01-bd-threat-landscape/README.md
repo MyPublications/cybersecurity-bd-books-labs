@@ -20,3 +20,6 @@ sudo apt update && sudo apt install -y dnsutils openssl curl
 chmod +x check_hygiene.sh
 ./check_hygiene.sh example.com
 ```
+
+## Tests
+There is no automated test suite: the script queries live DNS, TLS and HTTP for the domain you name, so its output depends on that domain. Check it by hand against `example.com`: it should print the four numbered sections ([1] SPF, [2] DMARC, [3] TLS certificate, [4] security headers), each with the record found or a `MISSING` or `NO ...` line.

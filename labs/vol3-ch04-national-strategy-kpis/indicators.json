@@ -1,0 +1,89 @@
+{
+  "strategy": "Riveria National Cyber Strategy 2027-2031 (fictional)",
+  "start": "2027-01-01",
+  "end": "2031-12-31",
+  "as_of": "2029-06-30",
+  "tolerance": 0.10,
+  "max_age_days": 400,
+  "indicators": [
+    {
+      "id": "K1",
+      "name": "Certified security professionals in the workforce",
+      "kind": "outcome",
+      "owner": "National Cyber Agency",
+      "source": "Annual workforce survey",
+      "baseline": {"value": 4000, "date": "2026-12-31"},
+      "target": {"value": 12000, "date": "2031-12-31"},
+      "latest": {"value": 6000, "date": "2028-12-31"}
+    },
+    {
+      "id": "K2",
+      "name": "CII operators with a completed risk assessment (%)",
+      "kind": "outcome",
+      "owner": "National Cyber Agency",
+      "source": "Agency assessment register",
+      "baseline": {"value": 20, "date": "2026-12-31"},
+      "target": {"value": 100, "date": "2030-12-31"},
+      "latest": {"value": 62, "date": "2029-03-31"}
+    },
+    {
+      "id": "K3",
+      "name": "Median days to patch a known-exploited flaw (government)",
+      "kind": "outcome",
+      "owner": "National CERT",
+      "source": "Patch telemetry from government networks",
+      "baseline": {"value": 60, "date": "2026-12-31"},
+      "target": {"value": 14, "date": "2031-12-31"},
+      "latest": {"value": 12, "date": "2029-03-31"}
+    },
+    {
+      "id": "K4",
+      "name": "Position in a global cybersecurity index",
+      "kind": "rank",
+      "owner": "National Cyber Agency",
+      "source": "Index publisher's website",
+      "baseline": {"value": 40, "date": "2026-12-31"},
+      "target": {"value": 20, "date": "2031-12-31"},
+      "latest": {"value": 55, "date": "2029-01-31"}
+    },
+    {
+      "id": "K5",
+      "name": "People reached by awareness sessions",
+      "kind": "output",
+      "owner": "Agency awareness unit",
+      "source": "Event attendance records",
+      "baseline": {"value": 0, "date": "2026-12-31"},
+      "target": {"value": 2000000, "date": "2031-12-31"},
+      "latest": {"value": 900000, "date": "2029-03-31"}
+    },
+    {
+      "id": "K6",
+      "name": "Phishing reports per 100 public-office staff",
+      "kind": "outcome",
+      "owner": "",
+      "source": "",
+      "target": {"value": 25, "date": "2031-12-31"}
+    },
+    {
+      "id": "K7",
+      "name": "Annual budget of the national agency (million units)",
+      "kind": "outcome",
+      "owner": "Finance Division",
+      "source": "Published budget documents",
+      "baseline": {"value": 3, "date": "2026-07-01"},
+      "target": {"value": 10, "date": "2033-06-30"},
+      "latest": {"value": 4, "date": "2027-06-30"}
+    },
+    {
+      "id": "K8",
+      "name": "Public-office staff completing phishing training",
+      "kind": "output",
+      "pairs_with": "K6",
+      "owner": "Agency awareness unit",
+      "source": "Training records",
+      "baseline": {"value": 5000, "date": "2026-12-31"},
+      "target": {"value": 40000, "date": "2030-12-31"},
+      "latest": {"value": 30000, "date": "2029-03-31"}
+    }
+  ]
+}

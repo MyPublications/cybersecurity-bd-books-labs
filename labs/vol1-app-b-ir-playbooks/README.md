@@ -14,6 +14,13 @@ Uses the Python 3 standard library only.
 - `playbook_lint.py` — the linter and calculator.
 - `test_playbook_lint.py` — unit tests.
 
+## Data Notice
+`sample_incidents.json` holds two fictional incidents. Each playbook step and notification regime cites a source key in `references.bib`; check the current text of each source before relying on a deadline. The linter reads only local files and contacts no system.
+
+## Prerequisites
+- Python 3, standard library only (tested with Python 3.12).
+- The book's `references.bib` two directories above this folder (`../../references.bib`). The companion repository has the same layout, with a copy of `references.bib` at its root, so the commands below work from a clone of either repository.
+
 ## Usage
 ```bash
 python3 playbook_lint.py playbooks.json sample_incidents.json ../../references.bib

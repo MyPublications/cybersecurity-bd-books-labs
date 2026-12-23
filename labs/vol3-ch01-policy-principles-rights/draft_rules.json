@@ -1,0 +1,74 @@
+{
+  "instrument": "Example Republic Draft Online Harms and Cyber Resilience Rules (fictional)",
+  "policy": {"max_review_days": 7},
+  "provisions": [
+    {
+      "id": "P1",
+      "title": "Removal of harmful content",
+      "kind": "power",
+      "right": "expression",
+      "aims": ["public_order", "religious_values"],
+      "undefined_terms": ["harmful"],
+      "discretion": "unfettered",
+      "scope": "content",
+      "decided_by": "executive",
+      "review_days": null,
+      "public_reporting": false
+    },
+    {
+      "id": "P2",
+      "title": "Suspension of an online platform",
+      "kind": "power",
+      "right": "expression",
+      "aims": ["national_security"],
+      "undefined_terms": [],
+      "discretion": "bounded",
+      "scope": "service",
+      "decided_by": "executive",
+      "review_days": 14,
+      "public_reporting": true
+    },
+    {
+      "id": "P3",
+      "title": "Insulting statements about a person",
+      "kind": "offence",
+      "right": "expression",
+      "aims": ["rights_or_reputations_of_others"],
+      "undefined_terms": ["insulting"],
+      "discretion": "bounded",
+      "category": "defamation",
+      "imprisonment_max_years": 3,
+      "requires_incitement": false
+    },
+    {
+      "id": "P4",
+      "title": "Hurting religious sentiment",
+      "kind": "offence",
+      "right": "expression",
+      "aims": ["religious_values"],
+      "undefined_terms": ["sentiment"],
+      "discretion": "bounded",
+      "category": "religious_insult",
+      "imprisonment_max_years": 2,
+      "requires_incitement": false
+    },
+    {
+      "id": "P5",
+      "title": "Incitement to violence against a group",
+      "kind": "offence",
+      "right": "expression",
+      "aims": ["rights_or_reputations_of_others", "public_order"],
+      "undefined_terms": [],
+      "discretion": "bounded",
+      "category": "incitement",
+      "imprisonment_max_years": 5,
+      "requires_incitement": true
+    },
+    {
+      "id": "P6",
+      "title": "Preservation of traffic data",
+      "kind": "power",
+      "right": "privacy"
+    }
+  ]
+}

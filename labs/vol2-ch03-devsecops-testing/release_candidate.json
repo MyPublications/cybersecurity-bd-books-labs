@@ -1,0 +1,65 @@
+{
+  "description": "Fictional release candidate of the e-KYC service from the Chapter 2 data flow diagram. CVE identifiers use the year 2099 and are synthetic.",
+  "release": {"name": "ekyc-service", "version": "2.4.0"},
+  "as_of": "2026-12-23",
+  "policy": {
+    "block_cvss_at_or_above": 9.0,
+    "epss_rule_min_cvss": 7.0,
+    "block_epss_at_or_above": 0.10,
+    "warn_cvss_at_or_above": 7.0,
+    "require_complete_sbom": true,
+    "min_slsa_build_level": 2
+  },
+  "build": {
+    "provenance": "signed",
+    "hosted_platform": true,
+    "isolated_runs": false,
+    "signing_key_isolated": false
+  },
+  "kev_catalog": [
+    {"cveID": "CVE-2099-10002", "dateAdded": "2026-12-10", "dueDate": "2026-12-31"}
+  ],
+  "findings": [
+    {"id": "F1", "tool": "sca", "cve": "CVE-2099-10001", "component": "imgparse",
+     "cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "epss": 0.03},
+    {"id": "F2", "tool": "sca", "cve": "CVE-2099-10002", "component": "htmlsafe",
+     "cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N", "epss": 0.41},
+    {"id": "F3", "tool": "sca", "cve": "CVE-2099-10003", "component": "tlswrap",
+     "cvss": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H", "epss": 0.02},
+    {"id": "F4", "tool": "sca", "cve": "CVE-2099-10004", "component": "jsonfast",
+     "cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N", "epss": 0.61},
+    {"id": "F5", "tool": "dast", "title": "KYC profile readable by another customer's token",
+     "cvss": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N"},
+    {"id": "F6", "tool": "sast", "title": "Server-side template injection in consent page",
+     "cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"},
+    {"id": "F7", "tool": "sast", "title": "Verbose stack trace on NID lookup failure",
+     "cvss": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:L/A:N"},
+    {"id": "F8", "tool": "secrets", "title": "SMS gateway API key committed in config"}
+  ],
+  "exceptions": [
+    {"finding": "F1", "expires": "2027-01-31", "approver": "CISO",
+     "compensating_control": "image upload disabled behind feature flag"},
+    {"finding": "F6", "expires": "2026-11-30", "approver": "Head of Engineering",
+     "compensating_control": "WAF rule"}
+  ],
+  "sbom": {
+    "author": "ci-sbom-generator",
+    "timestamp": "2026-12-22T18:40:00+06:00",
+    "components": [
+      {"supplier": "Example Labs", "name": "ekyc-service", "version": "2.4.0",
+       "unique_id": "pkg:generic/ekyc-service@2.4.0",
+       "depends_on": ["imgparse", "htmlsafe", "tlswrap", "jsonfast"],
+       "dependencies_complete": true},
+      {"supplier": "Open Imaging Project", "name": "imgparse", "version": "3.2.1",
+       "unique_id": "pkg:pypi/imgparse@3.2.1", "depends_on": [],
+       "dependencies_complete": true},
+      {"supplier": "", "name": "htmlsafe", "version": "1.0.9",
+       "unique_id": "pkg:pypi/htmlsafe@1.0.9", "depends_on": []},
+      {"supplier": "Secure Sockets Group", "name": "tlswrap", "version": "0.9.4",
+       "depends_on": [], "dependencies_complete": true},
+      {"supplier": "Fast Data Org", "name": "jsonfast", "version": "5.1.0",
+       "unique_id": "pkg:pypi/jsonfast@5.1.0", "depends_on": [],
+       "dependencies_complete": true}
+    ]
+  }
+}

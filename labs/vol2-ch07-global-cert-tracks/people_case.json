@@ -1,0 +1,43 @@
+{
+  "as_of": "2027-01-15",
+  "warning_days": 180,
+  "isc2_amf_usd": {"member": 135, "associate": 50},
+  "catalogue": {
+    "CISSP": {"vendor": "ISC2", "exam_usd": 749, "valid_years": 3, "cpe_cycle": 120,
+              "experience_months": 60, "waiver_months": 12,
+              "waiver_credentials": ["SSCP", "AWS-SCS"]},
+    "SSCP": {"vendor": "ISC2", "exam_usd": 249, "valid_years": 3, "cpe_cycle": 60},
+    "CKA": {"vendor": "Linux Foundation", "exam_usd": 445, "valid_years": 2},
+    "CKS": {"vendor": "Linux Foundation", "exam_usd": 445, "valid_years": 2,
+            "requires": ["CKA"]},
+    "AWS-SCS": {"vendor": "AWS", "exam_usd": 300, "valid_years": 3},
+    "AZ-500": {"vendor": "Microsoft", "exam_usd": null, "valid_years": 1,
+               "retired": "2026-08-31", "successor": "SC-500"},
+    "SC-500": {"vendor": "Microsoft", "exam_usd": null, "valid_years": 1},
+    "OSCP+": {"vendor": "OffSec", "exam_usd": 1699, "valid_years": 3,
+              "available_from": "2024-11-01"},
+    "OSCP": {"vendor": "OffSec", "exam_usd": null, "valid_years": null},
+    "OSWE": {"vendor": "OffSec", "exam_usd": 1749, "valid_years": null}
+  },
+  "people": [
+    {"id": "P1", "role": "SOC analyst, Dhaka bank (fictional)",
+     "holds": [{"cert": "AZ-500", "earned": "2026-02-26"}],
+     "experience_months": 30, "degree": true,
+     "plan": ["SC-500", "CISSP"], "budget_usd": 1000},
+    {"id": "P2", "role": "Penetration tester, Dhaka consultancy (fictional)",
+     "holds": [{"cert": "OSCP+", "earned": "2024-12-05"},
+               {"cert": "OSCP", "earned": "2024-12-05"},
+               {"cert": "CKA", "earned": "2025-03-20"}],
+     "experience_months": 40, "degree": true,
+     "plan": ["CKS", "OSWE"], "budget_usd": 2000},
+    {"id": "P3", "role": "Cloud engineer, Chattogram fintech (fictional)",
+     "holds": [{"cert": "AWS-SCS", "earned": "2023-11-01"},
+               {"cert": "SSCP", "earned": "2024-05-01", "cpe": 41}],
+     "experience_months": 54, "degree": false,
+     "plan": ["CISSP", "CKS"], "budget_usd": 1500},
+    {"id": "P4", "role": "Final-year CSE student, Rajshahi (fictional)",
+     "holds": [],
+     "experience_months": 0, "degree": false,
+     "plan": ["CKA", "CKS"], "budget_usd": 1000}
+  ]
+}

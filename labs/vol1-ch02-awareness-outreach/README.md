@@ -13,3 +13,6 @@ Use this scorer only for **authorised, non-punitive** awareness training and pos
 ```bash
 python3 phish_scale_scorer.py bd_scenarios.json
 ```
+
+## Tests
+There is no automated test suite. Check the scorer by hand: run the usage command, confirm that it exits with code 0 and rates all three scenarios in `bd_scenarios.json`, and compare the ratings with Lab 2.1 in Volume 1, Chapter 2 ("Very difficult", "Moderately difficult" and "Least difficult").

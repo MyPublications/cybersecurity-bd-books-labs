@@ -1,0 +1,211 @@
+{
+  "library": "Volume 3 clause templates (the book's illustrative drafting)",
+  "templates": [
+    {
+      "id": "P-SUPPORT",
+      "title": "Support period and software bill of materials",
+      "status": "usable",
+      "basis": ["ntia_sbom_min_2021", "oecd_dsps_2022"],
+      "text": "The Tenderer shall state, in the Technical Proposal Form, the number of years from the date of delivery for which it will supply security updates for the product, which shall be not less than {years} years, and shall attach a software bill of materials in machine-readable form that includes at least the minimum elements published by the National Telecommunications and Information Administration. A Tender that omits either item is non-responsive on the assurance floor.",
+      "params": {
+        "years": {"type": "int", "min": 1, "max": 10}
+      }
+    },
+    {
+      "id": "P-EVIDENCE",
+      "title": "Evidence features in the default configuration",
+      "status": "usable",
+      "basis": ["joint_secure_by_design_2023", "oecd_dsps_2022"],
+      "text": "The product shall, in its default configuration, record administrator sign-in and configuration changes, protect those records against alteration, and allow the Procuring Entity to export them in an open format without delay and without additional licence fee. The Tenderer shall document the export procedure and demonstrate it during the acceptance test.",
+      "params": {}
+    },
+    {
+      "id": "P-CONFORMITY",
+      "title": "Evidence of conformity",
+      "status": "usable",
+      "basis": ["ccra_2014", "ccra_news_bangladesh_2025", "ilac_mra_bab"],
+      "text": "The Tenderer shall show that the product conforms to {standard}. The Procuring Entity accepts the following evidence: {accepted}. A Common Criteria certificate is accepted only within the scope of the Common Criteria Recognition Arrangement. A test report is accepted only from a laboratory accredited to ISO/IEC 17025 for that standard by a signatory of the ILAC Mutual Recognition Arrangement for testing, and only if it is not older than {report_months} months on the closing date. This procurement is rated {risk} risk.",
+      "params": {
+        "standard": {"type": "text", "max": 60},
+        "accepted": {"type": "enum-list",
+                     "choices": ["Common Criteria certificate",
+                                 "accredited test report",
+                                 "supplier declaration"],
+                     "alone_forbidden": {"value": "supplier declaration",
+                                         "when": {"risk": "high"}}},
+        "report_months": {"type": "int", "min": 1, "max": 60},
+        "risk": {"type": "enum", "choices": ["high", "standard"]}
+      }
+    },
+    {
+      "id": "P-VULN",
+      "title": "Vulnerability handling",
+      "status": "usable",
+      "basis": ["oecd_vuln_2022", "cert_cvd_guide_2017"],
+      "text": "The Tenderer shall publish a vulnerability disclosure policy with clear and simple conditions, stating how reports are received and acknowledged. It shall fix or mitigate each confirmed vulnerability rated {severity} or above within {fix_days} days of confirming it, or within that period give the Procuring Entity its reasons and a compensating measure.",
+      "params": {
+        "severity": {"type": "enum", "choices": ["critical", "high"]},
+        "fix_days": {"type": "int", "min": 1, "max": 180}
+      }
+    },
+    {
+      "id": "P-ESCROW",
+      "title": "Source-code escrow",
+      "status": "usable",
+      "basis": ["oecd_dsps_2022"],
+      "text": "The Tenderer shall deposit the source code and build instructions of the product with an escrow agent acceptable to the Procuring Entity. The deposit shall be released to the Procuring Entity within {release_days} days if the Tenderer stops supplying security updates before the end of the support period it stated.",
+      "params": {
+        "release_days": {"type": "int", "min": 1, "max": 90}
+      }
+    },
+    {
+      "id": "P-OVERSIGHT",
+      "title": "Retained oversight of a managed service",
+      "status": "usable",
+      "basis": ["bb_cloud_guideline_2023", "bb_csf_2026"],
+      "text": "The Service Provider shall permit the Procuring Entity, and where the Procuring Entity is regulated by Bangladesh Bank, Bangladesh Bank, to audit the facilities, records and logs used to deliver the Service on {notice_days} days' notice. The Service Provider shall keep the Procuring Entity's logs for not less than {log_months} months, shall return them in an open format on request and at exit, and shall notify the Procuring Entity of a security incident affecting its data within {notify_hours} hours of detection.",
+      "params": {
+        "notice_days": {"type": "int", "min": 1, "max": 90},
+        "log_months": {"type": "int", "min": 1, "max": 120},
+        "notify_hours": {"type": "int", "min": 1, "max": 168}
+      }
+    },
+    {
+      "id": "P-PREFERENCE",
+      "title": "Domestic preference notice",
+      "status": "usable",
+      "basis": ["bd_ppr_2025", "bd_ppa_2006"],
+      "text": "Domestic preference applies to this international open tendering under rule 102 of the Public Procurement Rules 2025 and Schedule 2, at a margin of {margin} percent for {category}. Eligibility and the method of applying the margin are as set out in rule 102.",
+      "params": {
+        "category": {"type": "enum", "choices": ["goods", "works"]},
+        "margin": {"type": "percent", "min": 0,
+                   "max_by": {"param": "category",
+                              "values": {"goods": 15, "works": 7.5}}}
+      }
+    },
+    {
+      "id": "P-JV",
+      "title": "Joint venture for IT services",
+      "status": "usable",
+      "basis": ["bd_ppa_2006", "bd_ppa_amend_2026"],
+      "text": "This clause applies only to IT services procured with the Government's own funds. Where international proposals are indispensable for these services, a domestic consulting firm shall be a joint-venture partner, as required by the proviso to section 39(2) of the Public Procurement Act 2006.",
+      "params": {}
+    },
+    {
+      "id": "P-PILOT",
+      "title": "Pilot purchase of an early product",
+      "status": "proposal",
+      "basis": ["bd_bppa_act_2023"],
+      "text": "Under a pilot-purchase guideline issued by the Bangladesh Public Procurement Authority, the Procuring Entity may buy up to {units} units of a product at Technology Readiness Level {trl} or above, for evaluation in operation for not more than {months} months.",
+      "params": {
+        "units": {"type": "int", "min": 1, "max": 100},
+        "trl": {"type": "int", "min": 6, "max": 9},
+        "months": {"type": "int", "min": 1, "max": 24}
+      }
+    },
+    {
+      "id": "L-AUTH",
+      "title": "Written authorisation for security testing",
+      "status": "usable",
+      "basis": ["bd_csa_2026"],
+      "text": "{signatory}, acting as {authority}, authorises testing of {targets}, all within assets the signatory controls ({assets}), and excludes {exclusions}. The window runs from {window_start} to {window_end}. Allowed techniques: {allowed}. Prohibited techniques: {prohibited}. Data rules: {data_rules}. Permission of the owner of any target the signatory does not control: {owner_permission}.",
+      "params": {
+        "signatory": {"type": "text", "max": 60},
+        "authority": {"type": "text", "max": 60},
+        "targets": {"type": "list"},
+        "assets": {"type": "list"},
+        "exclusions": {"type": "list"},
+        "window_start": {"type": "time"},
+        "window_end": {"type": "time"},
+        "allowed": {"type": "list"},
+        "prohibited": {"type": "list"},
+        "data_rules": {"type": "text", "max": 120},
+        "owner_permission": {"type": "text", "max": 120}
+      },
+      "after": [["window_start", "window_end"]]
+    },
+    {
+      "id": "L-REPORT",
+      "title": "Incident-reporting rule with a stated hour",
+      "status": "usable",
+      "basis": ["bd_csa_2026", "bb_csf_2026"],
+      "text": "An entity at which a cyber incident occurs shall report it to {recipient} within {hours} hours of detecting it. The report shall state the detection time and, if known, the occurrence time, each with its UTC offset. A follow-up report shall be sent within {follow_up_days} days. Deadlines under this rule are read at UTC{zone}.",
+      "params": {
+        "recipient": {"type": "text", "max": 60},
+        "hours": {"type": "int", "min": 1, "max": 168},
+        "follow_up_days": {"type": "int", "min": 1, "max": 60},
+        "zone": {"type": "offset"}
+      }
+    },
+    {
+      "id": "L-LABREC",
+      "title": "Recognition of testing laboratories",
+      "status": "usable",
+      "basis": ["bd_csa_2026", "ilac_mra_bab"],
+      "text": "The Agency recognises a laboratory for {scope} only if it is accredited to ISO/IEC 17025 for that scope by an accreditation body that signs the ILAC Mutual Recognition Arrangement for testing. Recognition lasts {validity_years} years and lapses if the accreditation lapses or its scope no longer covers the work.",
+      "params": {
+        "scope": {"type": "list"},
+        "validity_years": {"type": "int", "min": 1, "max": 5}
+      }
+    },
+    {
+      "id": "L-OVERSIGHT",
+      "title": "Oversight of a content power",
+      "status": "usable",
+      "basis": ["un_iccpr_1966", "un_hrc_gc34_2011", "ohchr_dsa_note_2022", "oecd_dsrm_2022"],
+      "text": "An order under this provision shall state its legal basis and its aim, which shall be {aim}, and shall name the specific content concerned. It shall be reviewed by {reviewer}, which is independent of the authority making the order, within {review_days} days. The authority shall publish the number of orders made, their grounds and the outcome of review {publish}.",
+      "params": {
+        "aim": {"type": "enum",
+                "choices": ["respect of the rights or reputations of others",
+                            "the protection of national security",
+                            "the protection of public order",
+                            "the protection of public health",
+                            "the protection of public morals"]},
+        "reviewer": {"type": "text", "max": 60},
+        "review_days": {"type": "int", "min": 1, "max": 30},
+        "publish": {"type": "enum", "choices": ["every quarter", "every year"]}
+      }
+    },
+    {
+      "id": "L-INDICATOR",
+      "title": "Strategy indicator record",
+      "status": "usable",
+      "basis": ["itu_ncs_guide_2025"],
+      "text": "Indicator: {name}. Definition: {definition}. Baseline: {baseline} in {baseline_month}. Target: {target} by {target_month}. Data source: {source}. Owner: {owner}. Monitored by: {monitor}.",
+      "params": {
+        "name": {"type": "text", "max": 60},
+        "definition": {"type": "text", "max": 160},
+        "baseline": {"type": "text", "max": 30},
+        "baseline_month": {"type": "month"},
+        "target": {"type": "text", "max": 30},
+        "target_month": {"type": "month"},
+        "source": {"type": "text", "max": 60},
+        "owner": {"type": "text", "max": 60},
+        "monitor": {"type": "text", "max": 60}
+      },
+      "after": [["baseline_month", "target_month"]]
+    },
+    {
+      "id": "L-PACKAGE",
+      "title": "Roadmap work package record",
+      "status": "usable",
+      "basis": ["itu_ncs_guide_2025", "bd_dpp_handbook_2024"],
+      "text": "Work package {name}. Owner: {owner}. Funding: {funding}. Duration: {months} months, starting after {waits_for}. Deadline: {deadline}.",
+      "params": {
+        "name": {"type": "text", "max": 60},
+        "owner": {"type": "text", "max": 60},
+        "funding": {"type": "text", "max": 60},
+        "months": {"type": "int", "min": 1, "max": 60},
+        "waits_for": {"type": "list"},
+        "deadline": {"type": "month"}
+      }
+    }
+  ],
+  "profiles": {
+    "product": ["P-SUPPORT", "P-EVIDENCE", "P-CONFORMITY", "P-VULN", "P-ESCROW"],
+    "managed-service": ["P-OVERSIGHT", "P-VULN"],
+    "test-engagement": ["L-AUTH"],
+    "reporting-rule": ["L-REPORT"],
+    "strategy-annex": ["L-INDICATOR", "L-PACKAGE"]
+  }
+}

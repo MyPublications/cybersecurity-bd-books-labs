@@ -1,0 +1,62 @@
+{
+  "case_id": "CASE-V2C1-001",
+  "currency_label": "illustrative cost units (CU)",
+  "years": 5,
+  "discount_rate": 0.10,
+  "cost_per_fte": 1000,
+  "break_even_reference": "A",
+  "break_even_candidate": "B",
+  "options": [
+    {
+      "id": "A",
+      "name": "Imported commercial licence",
+      "one_time": 1200,
+      "annual": {"licence": 2500, "hosting": 300, "training": 150, "upgrade": 100},
+      "staff_fte": 1.0
+    },
+    {
+      "id": "B",
+      "name": "Self-hosted open source",
+      "one_time": 900,
+      "annual": {"licence": 0, "hosting": 450, "training": 250, "upgrade": 400},
+      "staff_fte": 2.5
+    },
+    {
+      "id": "C",
+      "name": "Local vendor subscription",
+      "one_time": 600,
+      "annual": {"licence": 1400, "hosting": 300, "training": 100, "upgrade": 50},
+      "staff_fte": 1.2
+    }
+  ],
+  "product": {
+    "name": "NodiGuard log collector (fictional local product)",
+    "ssdf": {
+      "PO.1": "documented",
+      "PO.2": "partial",
+      "PO.3": "documented",
+      "PO.4": "none",
+      "PO.5": "partial",
+      "PS.1": "documented",
+      "PS.2": "none",
+      "PS.3": "partial",
+      "PW.1": "partial",
+      "PW.2": "none",
+      "PW.4": "documented",
+      "PW.5": "partial",
+      "PW.6": "none",
+      "PW.7": "partial",
+      "PW.8": "partial",
+      "PW.9": "documented",
+      "RV.1": "partial",
+      "RV.2": "partial",
+      "RV.3": "none"
+    },
+    "buyer_checks": {
+      "3.1.6.3": false,
+      "3.1.6.4": false,
+      "4.1.4.9": true,
+      "4.1.4.12": true
+    }
+  }
+}

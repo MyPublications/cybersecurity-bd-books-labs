@@ -15,6 +15,13 @@ Uses the Python 3 standard library only.
 - `roadmap_matrix.py` — the builder.
 - `test_roadmap_matrix.py` — unit tests.
 
+## Data Notice
+The exam facts and retirement dates in `certs.json` come from official vendor pages and change; re-check them before relying on them. The builder reads only local files: it does not run the tools in `tools.json` and contacts no system.
+
+## Prerequisites
+- Python 3, standard library only (tested with Python 3.12).
+- The book's `references.bib` two directories above this folder (`../../references.bib`). The other book labs must sit beside this one, because `tools.json` lists lab paths that the builder checks. The companion repository has the same layout, with a copy of `references.bib` at its root, so the commands below work from a clone of either repository.
+
 ## Usage
 ```bash
 python3 roadmap_matrix.py tools.json certs.json ../../references.bib 2026-12-22

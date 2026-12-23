@@ -16,6 +16,13 @@ Uses the Python 3 standard library only.
 - `checklist_verifier.py` — the verifier.
 - `test_checklist_verifier.py` — unit tests.
 
+## Data Notice
+Each item in `sector_checklists.json` summarises a clause of a published source and records its source key, clause and PDF page; check the source before relying on an item. `sample_assessment.json` is fictional teaching data. The verifier reads only local files and contacts no system.
+
+## Prerequisites
+- Python 3, standard library only (tested with Python 3.12).
+- The book's `references.bib` two directories above this folder (`../../references.bib`). The companion repository has the same layout, with a copy of `references.bib` at its root, so the commands below work from a clone of either repository.
+
 ## Usage
 ```bash
 python3 checklist_verifier.py sector_checklists.json ../../references.bib

@@ -1,0 +1,50 @@
+{
+  "campaign": "Safe Online 2029 (fictional)",
+  "start": "2029-01-01",
+  "end": "2029-12-31",
+  "rules": {"z": 1.96, "design_effect": 1.5, "min_cell": 10},
+  "objectives": [
+    {"id": "O1", "name": "Fewer people lose money to wallet fraud"},
+    {"id": "O2", "name": "Women report online abuse and get help"},
+    {"id": "O3", "name": "Schools teach safe account settings"},
+    {"id": "O4", "name": "Small firms keep software updated"}
+  ],
+  "indicators": [
+    {"id": "I1", "objective": "O1", "kind": "activity",
+     "name": "Leaflets distributed", "value": 250000},
+    {"id": "I2", "objective": "O1", "kind": "output",
+     "name": "People reached (broadcast estimate)", "value": 4100000},
+    {"id": "I3", "objective": "O1", "kind": "outcome", "source": "survey",
+     "name": "Adults who never share a wallet PIN",
+     "baseline": {"date": "2028-11-15", "p": 0.41, "n": 1200},
+     "latest": {"date": "2029-11-20", "p": 0.47, "n": 1200}},
+    {"id": "I4", "objective": "O1", "kind": "outcome", "source": "reports",
+     "name": "Wallet-fraud reports received", "value": 1840},
+    {"id": "I5", "objective": "O2", "kind": "activity",
+     "name": "District workshops held", "value": 64},
+    {"id": "I6", "objective": "O2", "kind": "outcome", "source": "reports",
+     "name": "Abuse reports to the helpline", "value": 58},
+    {"id": "I7", "objective": "O3", "kind": "output",
+     "name": "Teachers trained", "value": 3200},
+    {"id": "I8", "objective": "O3", "kind": "output",
+     "name": "Students reached", "value": 410000},
+    {"id": "I9", "objective": "O4", "kind": "outcome", "source": "survey",
+     "name": "Firms with automatic updates on",
+     "baseline": {"date": "2028-12-01", "p": 0.30, "n": 300},
+     "latest": {"date": "2029-12-01", "p": 0.34, "n": 300}},
+    {"id": "I10", "objective": "O4", "kind": "outcome", "source": "survey",
+     "name": "Firms that restored from a backup test",
+     "higher_is_better": true,
+     "baseline": {"date": "2029-03-01", "p": 0.18, "n": 300},
+     "latest": {"date": "2029-12-01", "p": 0.25, "n": 300}}
+  ],
+  "published": {
+    "indicator": "I6",
+    "cells": [
+      {"area": "Northfield", "count": 37},
+      {"area": "Eastmere", "count": 12},
+      {"area": "Saltmarsh", "count": 6},
+      {"area": "Hollin", "count": 3}
+    ]
+  }
+}

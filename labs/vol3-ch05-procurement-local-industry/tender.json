@@ -1,0 +1,113 @@
+{
+  "tender": {
+    "id": "RIV-2029-EP-01",
+    "title": "Endpoint protection, 2,000 devices (fictional)",
+    "bid_date": "2029-03-01"
+  },
+  "rules": {
+    "preference_margin": 0.10,
+    "local_content_min": 0.30,
+    "local_share_min": 0.50,
+    "min_support_years": 5,
+    "max_test_age_days": 730,
+    "patch_days_max": 30
+  },
+  "bids": [
+    {
+      "id": "B1",
+      "bidder": "Kestrel Systems (fictional)",
+      "origin": "local",
+      "local_share": 1.0,
+      "local_content": 0.45,
+      "price": 1150000,
+      "evidence": {
+        "sbom": true,
+        "support_years": 5,
+        "vuln_policy": true,
+        "test_report_date": "2028-06-10",
+        "log_export": true,
+        "patch_days": 21
+      }
+    },
+    {
+      "id": "B2",
+      "bidder": "Arden Secure (fictional)",
+      "origin": "foreign",
+      "local_share": 0.0,
+      "local_content": 0.0,
+      "price": 1080000,
+      "evidence": {
+        "sbom": true,
+        "support_years": 7,
+        "vuln_policy": true,
+        "test_report_date": "2028-09-15",
+        "log_export": true,
+        "patch_days": 14
+      }
+    },
+    {
+      "id": "B3",
+      "bidder": "Kestrel-Larch JV (fictional)",
+      "origin": "jv",
+      "local_share": 0.55,
+      "local_content": 0.35,
+      "price": 1120000,
+      "evidence": {
+        "sbom": true,
+        "support_years": 6,
+        "vuln_policy": true,
+        "test_report_date": "2028-01-20",
+        "log_export": true,
+        "patch_days": 30
+      }
+    },
+    {
+      "id": "B4",
+      "bidder": "Larch-Osprey JV (fictional)",
+      "origin": "jv",
+      "local_share": 0.40,
+      "local_content": 0.40,
+      "price": 1060000,
+      "evidence": {
+        "sbom": true,
+        "support_years": 5,
+        "vuln_policy": true,
+        "test_report_date": "2028-11-30",
+        "log_export": true,
+        "patch_days": 21
+      }
+    },
+    {
+      "id": "B5",
+      "bidder": "Quill Networks (fictional)",
+      "origin": "local",
+      "local_share": 1.0,
+      "local_content": 0.60,
+      "price": 890000,
+      "evidence": {
+        "sbom": false,
+        "support_years": 2,
+        "vuln_policy": true,
+        "test_report_date": "2028-12-01",
+        "log_export": true,
+        "patch_days": 30
+      }
+    },
+    {
+      "id": "B6",
+      "bidder": "Tamarind Labs (fictional)",
+      "origin": "local",
+      "local_share": 1.0,
+      "local_content": 0.25,
+      "price": 1100000,
+      "evidence": {
+        "sbom": true,
+        "support_years": 5,
+        "vuln_policy": false,
+        "test_report_date": "2026-11-02",
+        "log_export": true,
+        "patch_days": 45
+      }
+    }
+  ]
+}

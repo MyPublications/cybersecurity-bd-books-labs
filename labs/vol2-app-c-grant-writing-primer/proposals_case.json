@@ -1,0 +1,270 @@
+{
+  "_notice": "Fictional proposals, teams and marks for teaching. Call limits are from the September 2024 DRAFT ATF Operations Manual and the 2026 W3b evaluation form; check the current edition before use.",
+  "call": {
+    "name": "HEAT ATF Window 3(b): draft ATFOM (Sep 2024), W3b form (2026)",
+    "max_months": 36,
+    "duration_basis": "ATFOM 4.11.1",
+    "grant_tk": {"min": 20000000, "max": 100000000},
+    "grant_basis": "ATFOM Table 1",
+    "categories": ["equipment", "works", "consultants", "travel_abroad",
+                   "student_allowance", "research_staff", "data_collection",
+                   "training_workshops", "patent_filing", "operations"],
+    "ineligible": {
+      "regular_salary": "ATFOM 2.7.7(a)",
+      "new_building": "ATFOM 2.7.7(c)",
+      "motor_vehicle": "ATFOM 2.7.7(e)"
+    },
+    "caps": [
+      {"category": "works", "max_pct": 10, "basis": "ATFOM 2.7.3"},
+      {"category": "consultants", "max_pct": 10, "basis": "ATFOM 2.7.5(e)"},
+      {"category": "travel_abroad", "max_pct": 5, "max_tk": 2000000,
+       "basis": "ATFOM fn 19"}
+    ],
+    "students": {
+      "category": "student_allowance",
+      "basis": "ATFOM fn 14",
+      "levels": {
+        "masters": {"max_count": 4, "max_months": 18, "max_monthly_tk": 30000},
+        "phd": {"max_count": 4, "max_months": 36, "max_monthly_tk": 50000}
+      }
+    },
+    "team": {
+      "aspm": [1, 2],
+      "members": [1, 2],
+      "industry_member": true,
+      "basis": "ATFOM 3.3.8.5",
+      "min_service_years": 4,
+      "service_basis": "ATFOM 3.3.12.2",
+      "other_projects_limit_tk": 10000000,
+      "projects_basis": "ATFOM 3.3.12.1"
+    },
+    "evaluation_basis": "ATFOM 4.6.9 and 4.6.11",
+    "self_score_target": 70,
+    "rubric": [
+      {"id": "A1", "section": "A", "max": 3.0, "name": "Background and research problem"},
+      {"id": "A2", "section": "A", "max": 5.0, "name": "General and specific objectives"},
+      {"id": "A3", "section": "A", "max": 2.0, "name": "Expected outcomes"},
+      {"id": "A4", "section": "A", "max": 4.0, "name": "Literature review and research gaps"},
+      {"id": "A5", "section": "A", "max": 1.0, "name": "Theoretical or conceptual framework"},
+      {"id": "A6", "section": "A", "max": 7.0, "name": "Methodology"},
+      {"id": "A7", "section": "A", "max": 3.0, "name": "SWOT analysis of the entity"},
+      {"id": "A8", "section": "A", "max": 5.0, "name": "Milestones, indicators and logframe"},
+      {"id": "A9", "section": "A", "max": 2.0, "name": "Relevance"},
+      {"id": "A10", "section": "A", "max": 2.0, "name": "Contributions"},
+      {"id": "A11", "section": "A", "max": 4.0, "name": "Summary of estimated budget"},
+      {"id": "A12", "section": "A", "max": 2.0, "name": "Expenditure and procurement plan"},
+      {"id": "A13", "section": "A", "max": 2.0, "name": "Work plan"},
+      {"id": "A14", "section": "A", "max": 3.0, "name": "Probable impacts"},
+      {"id": "A15", "section": "A", "max": 3.0, "name": "Dissemination strategy"},
+      {"id": "A16", "section": "A", "max": 5.0, "name": "Sustainability plan"},
+      {"id": "A17", "section": "A", "max": 2.0, "name": "References (APA 7th edition)"},
+      {"id": "A18", "section": "A", "max": 5.0, "name": "Proposal design"},
+      {"id": "B1", "section": "B", "max": 20.0, "name": "Experience of the SPMT"},
+      {"id": "B2", "section": "B", "max": 3.0, "name": "Innovativeness and potential impact"},
+      {"id": "B3", "section": "B", "max": 4.0, "name": "Commercialisation potential"},
+      {"id": "B4", "section": "B", "max": 2.0, "name": "Patenting potential"},
+      {"id": "B5", "section": "B", "max": 1.0, "name": "Technological risks"},
+      {"id": "B6", "section": "B", "max": 3.0, "name": "Collaboration strategy"},
+      {"id": "B7", "section": "B", "max": 1.0, "name": "Industry profile"},
+      {"id": "B8", "section": "B", "max": 2.0, "name": "Industrial research capacity"},
+      {"id": "B9", "section": "B", "max": 2.0, "name": "Industry partner background"},
+      {"id": "B10", "section": "B", "max": 2.0, "name": "Promoting innovation in the entity"}
+    ]
+  },
+  "proposals": [
+    {
+      "id": "P1",
+      "title": "Bangla smishing triage for agent-banking outlets",
+      "months": 36,
+      "objectives": ["O1", "O2", "O3"],
+      "work_packages": [
+        {"id": "WP1", "start": 1, "end": 12},
+        {"id": "WP2", "start": 7, "end": 30},
+        {"id": "WP3", "start": 25, "end": 36}
+      ],
+      "milestones": [
+        {"id": "M1", "objective": "O1", "month": 6, "verification": "Consented message corpus and data sheet"},
+        {"id": "M2", "objective": "O2", "month": 18, "verification": "Evaluation report on a held-out month"},
+        {"id": "M3", "objective": "O3", "month": 33, "verification": "Pilot log from partner outlets"}
+      ],
+      "indicators": [
+        {"id": "I1", "objective": "O2", "calculation": "Papers accepted in Scopus-indexed journals", "baseline": 0, "target": 2, "verification": "Acceptance letters"},
+        {"id": "I2", "objective": "O3", "calculation": "Outlets using the triage tool", "baseline": 0, "target": 20, "verification": "Partner deployment register"},
+        {"id": "I3", "objective": "O2", "calculation": "Smishing messages flagged / smishing messages received", "baseline": null, "target": 0.9, "verification": "Monthly sample audit"}
+      ],
+      "budget": {
+        "total_tk": 31000000,
+        "lines": [
+          {"item": "GPU server and test handsets", "category": "equipment", "tk": 9000000},
+          {"item": "Student allowances", "category": "student_allowance", "tk": 4680000},
+          {"item": "Research associates", "category": "research_staff", "tk": 3600000},
+          {"item": "Patent attorney and legal review", "category": "consultants", "tk": 2000000},
+          {"item": "Lab partition and wiring", "category": "works", "tk": 1500000},
+          {"item": "Collaborative research visits", "category": "travel_abroad", "tk": 1800000},
+          {"item": "Annotation and field survey", "category": "data_collection", "tk": 3000000},
+          {"item": "Outlet staff workshops", "category": "training_workshops", "tk": 1200000},
+          {"item": "Patent application", "category": "patent_filing", "tk": 800000},
+          {"item": "Cloud, consumables and audit", "category": "operations", "tk": 3420000}
+        ]
+      },
+      "students": [
+        {"level": "phd", "count": 2, "months": 36, "monthly_tk": 50000},
+        {"level": "masters", "count": 2, "months": 18, "monthly_tk": 30000}
+      ],
+      "team": [
+        {"id": "T1", "role": "SPM", "industry": false, "service_years": 14, "other_projects_tk": 0},
+        {"id": "T2", "role": "ASPM", "industry": false, "service_years": 9, "other_projects_tk": 3000000},
+        {"id": "T3", "role": "Member", "industry": true},
+        {"id": "T4", "role": "Member", "industry": false, "other_projects_tk": 0}
+      ],
+      "research": {
+        "human_data": true,
+        "ethics_plan": "Consent from outlet staff; message bodies stripped of numbers and names; ethics committee review before collection",
+        "vulnerability_research": false,
+        "disclosure_plan": "",
+        "data_plan": {
+          "identifier": "DOI from the university repository",
+          "licence": "",
+          "access": "Metadata public; messages shared under a data-use agreement"
+        }
+      },
+      "self_scores": {
+        "A1": 2.5, "A2": 4.0, "A3": 1.5, "A4": 3.0, "A5": 1.0, "A6": 6.0,
+        "A7": 2.5, "A8": 4.0, "A9": 2.0, "A10": 1.5, "A11": 3.0, "A12": 1.5,
+        "A13": 1.5, "A14": 2.5, "A15": 2.5, "A16": 4.0, "A17": 2.0, "A18": 4.0,
+        "B1": 12.0, "B2": 2.5, "B3": 3.0, "B4": 1.0, "B5": 1.0, "B6": 2.5,
+        "B7": 1.0, "B8": 1.5, "B9": 1.5, "B10": 1.5
+      }
+    },
+    {
+      "id": "P2",
+      "title": "SBOM and firmware analysis for a local router maker",
+      "months": 36,
+      "objectives": ["O1", "O2", "O3"],
+      "work_packages": [
+        {"id": "WP1", "start": 1, "end": 12},
+        {"id": "WP2", "start": 10, "end": 30},
+        {"id": "WP3", "start": 28, "end": 40}
+      ],
+      "milestones": [
+        {"id": "M1", "objective": "O1", "month": 9, "verification": "Firmware corpus inventory"},
+        {"id": "M2", "objective": "O2", "month": 24, "verification": "SBOM tool release and test report"},
+        {"id": "M3", "objective": "O3", "month": 34, "verification": "Partner build pipeline log"}
+      ],
+      "indicators": [
+        {"id": "I1", "objective": "O2", "calculation": "Firmware images with a generated SBOM / images in corpus", "baseline": 0, "target": 0.8, "verification": "Corpus report"},
+        {"id": "I2", "objective": "O3", "calculation": "Partner product lines building with SBOM", "baseline": 0, "target": 3, "verification": "Partner release notes"}
+      ],
+      "budget": {
+        "total_tk": 45000000,
+        "lines": [
+          {"item": "Firmware lab: JTAG, analysers, servers", "category": "equipment", "tk": 14000000},
+          {"item": "Student allowances", "category": "student_allowance", "tk": 7560000},
+          {"item": "Research associates", "category": "research_staff", "tk": 3600000},
+          {"item": "Embedded-security consultants", "category": "consultants", "tk": 5400000},
+          {"item": "Shielded test room", "category": "works", "tk": 3000000},
+          {"item": "Collaborative research visits", "category": "travel_abroad", "tk": 2000000},
+          {"item": "Patent application", "category": "patent_filing", "tk": 1000000},
+          {"item": "Vendor engineer training", "category": "training_workshops", "tk": 1500000},
+          {"item": "Devices, consumables and audit", "category": "operations", "tk": 6940000}
+        ]
+      },
+      "students": [
+        {"level": "phd", "count": 3, "months": 36, "monthly_tk": 50000},
+        {"level": "masters", "count": 4, "months": 18, "monthly_tk": 30000}
+      ],
+      "team": [
+        {"id": "T1", "role": "SPM", "industry": false, "service_years": 10, "other_projects_tk": 0},
+        {"id": "T2", "role": "ASPM", "industry": false, "service_years": 8, "other_projects_tk": 0},
+        {"id": "T3", "role": "ASPM", "industry": false, "service_years": 5, "other_projects_tk": 0},
+        {"id": "T4", "role": "Member", "industry": false, "other_projects_tk": 0}
+      ],
+      "research": {
+        "human_data": false,
+        "ethics_plan": "",
+        "vulnerability_research": true,
+        "disclosure_plan": "",
+        "data_plan": {
+          "identifier": "DOI for the SBOM dataset",
+          "licence": "CC BY 4.0 for SBOMs; firmware not redistributed",
+          "access": "SBOMs public after vendor fixes; firmware on request"
+        }
+      },
+      "self_scores": {
+        "A1": 2.0, "A2": 3.5, "A3": 1.0, "A4": 2.5, "A5": 0.5, "A6": 5.0,
+        "A7": 2.0, "A8": 3.0, "A9": 1.5, "A10": 1.5, "A11": 2.5, "A12": 1.0,
+        "A13": 1.0, "A14": 2.0, "A15": 2.0, "A16": 3.0, "A17": 1.5, "A18": 3.5,
+        "B1": 11.0, "B2": 2.5, "B3": 2.5, "B4": 1.0, "B5": 0.5, "B6": 1.5,
+        "B7": 0.5, "B8": 1.0, "B9": 1.0, "B10": 1.0
+      }
+    },
+    {
+      "id": "P3",
+      "title": "Privacy-preserving indicator sharing between bank SOCs",
+      "months": 24,
+      "objectives": ["O1", "O2", "O3"],
+      "work_packages": [
+        {"id": "WP1", "start": 1, "end": 8},
+        {"id": "WP2", "start": 6, "end": 20},
+        {"id": "WP3", "start": 18, "end": 24}
+      ],
+      "milestones": [
+        {"id": "M1", "objective": "O1", "month": 6, "verification": "Signed data-sharing agreement and threat model"},
+        {"id": "M2", "objective": "O2", "month": 15, "verification": "Protocol prototype and test report"},
+        {"id": "M3", "objective": "O3", "month": 23, "verification": "Pilot report from the partner SOC"}
+      ],
+      "indicators": [
+        {"id": "I1", "objective": "O2", "calculation": "Papers accepted in Scopus-indexed journals", "baseline": 0, "target": 2, "verification": "Acceptance letters"},
+        {"id": "I2", "objective": "O3", "calculation": "Indicators exchanged per week in the pilot", "baseline": 0, "target": 500, "verification": "Pilot exchange logs"}
+      ],
+      "budget": {
+        "total_tk": 24000000,
+        "lines": [
+          {"item": "Servers and secure enclave hardware", "category": "equipment", "tk": 7000000},
+          {"item": "Student allowances", "category": "student_allowance", "tk": 2280000},
+          {"item": "Research associate", "category": "research_staff", "tk": 1200000},
+          {"item": "Privacy-law and patent advice", "category": "consultants", "tk": 2400000},
+          {"item": "Secure room fit-out", "category": "works", "tk": 1000000},
+          {"item": "Collaborative research visits", "category": "travel_abroad", "tk": 1200000},
+          {"item": "SOC analyst workshops", "category": "training_workshops", "tk": 1000000},
+          {"item": "Synthetic-log generation and labelling", "category": "data_collection", "tk": 2500000},
+          {"item": "Cloud, consumables and audit", "category": "operations", "tk": 5420000}
+        ]
+      },
+      "students": [
+        {"level": "phd", "count": 1, "months": 24, "monthly_tk": 50000},
+        {"level": "masters", "count": 2, "months": 18, "monthly_tk": 30000}
+      ],
+      "team": [
+        {"id": "T1", "role": "SPM", "industry": false, "service_years": 4, "other_projects_tk": 0},
+        {"id": "T2", "role": "ASPM", "industry": true},
+        {"id": "T3", "role": "Member", "industry": false, "other_projects_tk": 9900000}
+      ],
+      "research": {
+        "human_data": true,
+        "ethics_plan": "Analyst interviews with consent; no customer data leaves the bank; review board approval",
+        "vulnerability_research": false,
+        "disclosure_plan": "",
+        "data_plan": {
+          "identifier": "DOI for the synthetic log set and code",
+          "licence": "CC BY 4.0 for synthetic data; Apache-2.0 for code",
+          "access": "Synthetic data public; real logs stay inside the bank"
+        }
+      },
+      "self_scores": {
+        "A1": 3.0, "A2": 4.5, "A3": 2.0, "A4": 3.5, "A5": 1.0, "A6": 6.0,
+        "A7": 2.5, "A8": 4.5, "A9": 2.0, "A10": 2.0, "A11": 3.5, "A12": 2.0,
+        "A13": 2.0, "A14": 2.5, "A15": 2.5, "A16": 4.5, "A17": 2.0, "A18": 4.5,
+        "B1": 14.0, "B2": 2.5, "B3": 3.0, "B4": 1.5, "B5": 1.0, "B6": 2.5,
+        "B7": 1.0, "B8": 1.5, "B9": 1.5, "B10": 1.5
+      }
+    }
+  ],
+  "evaluations": [
+    {"id": "E1", "window3": true, "aep": [72, 66, 75], "panel": [7, 8, 6, 7, 8, 6]},
+    {"id": "E2", "window3": false, "aep": [62, 85]},
+    {"id": "E3", "window3": false, "aep": [62, 85, 71]},
+    {"id": "E4", "window3": false, "aep": [60, 82, 71]},
+    {"id": "E5", "window3": false, "aep": [70, 90]}
+  ]
+}

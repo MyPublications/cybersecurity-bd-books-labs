@@ -1,0 +1,22 @@
+{
+  "document": "Osprey Water Board: endpoint protection (fictional)",
+  "kind": "tender",
+  "profiles": ["product", "managed-service"],
+  "clauses": [
+    {"template": "P-SUPPORT", "params": {"years": 0}},
+    {"template": "P-EVIDENCE", "params": {}},
+    {"template": "P-CONFORMITY",
+     "params": {"standard": "ETSI EN 303 645",
+                "accepted": ["supplier declaration"],
+                "report_months": 24, "risk": "high"}},
+    {"template": "P-VULN",
+     "params": {"severity": "medium", "fix_days": 30}},
+    {"template": "P-OVERSIGHT",
+     "params": {"notice_day": 10, "log_months": 12,
+                "notify_hours": "[N]"}},
+    {"template": "P-PREFERENCE",
+     "params": {"category": "goods", "margin": 20}},
+    {"template": "P-PILOT",
+     "params": {"units": 5, "trl": 7, "months": 6}}
+  ]
+}

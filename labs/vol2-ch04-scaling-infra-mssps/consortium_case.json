@@ -1,0 +1,35 @@
+{
+  "case_id": "CASE-V2C4-001",
+  "description": "Five fictional small finance companies weighing 24/7 monitoring, log retention and forensic options. All costs are illustrative cost units, not Bangladeshi prices.",
+  "currency": "illustrative cost units (CU)",
+  "cost_per_fte": 1000,
+  "staffing": {"hours_per_week": 40, "leave_fraction": 0.15},
+  "members": [
+    {"name": "FinCo-A", "endpoints": 300, "log_gb_per_day": 2.0, "expected_incidents_per_year": 0.5},
+    {"name": "FinCo-B", "endpoints": 450, "log_gb_per_day": 3.0, "expected_incidents_per_year": 1},
+    {"name": "FinCo-C", "endpoints": 600, "log_gb_per_day": 4.0, "expected_incidents_per_year": 1},
+    {"name": "FinCo-D", "endpoints": 900, "log_gb_per_day": 6.0, "expected_incidents_per_year": 2},
+    {"name": "FinCo-E", "endpoints": 1250, "log_gb_per_day": 9.0, "expected_incidents_per_year": 4,
+     "log_policy_override": {"cold_days": 275}}
+  ],
+  "options": {
+    "in_house": {"seats": 1, "lead_fte": 1, "tooling_per_member": 600},
+    "mssp": {"fee_per_endpoint": 3, "onboarding": 600, "contract_years": 3, "liaison_fte": 0.5},
+    "shared_soc": {"seats": 2, "lead_fte": 1, "tooling": 2000, "liaison_fte_per_member": 0.25,
+                   "split": "endpoints"}
+  },
+  "log_policy": {
+    "required_days": 730,
+    "hot_days": 90,
+    "cold_days": 640,
+    "cold_compression_ratio": 5,
+    "hot_price_per_gb_month": 0.10,
+    "cold_price_per_gb_month": 0.01
+  },
+  "dfir": {
+    "examiner_fte": 1,
+    "lab_tooling": 600,
+    "retainer_fee": 300,
+    "cost_per_incident_external": 400
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "incident": {
+    "name": "Shared platform compromise, Kestrel Pay Group (fictional)",
+    "occurred": "2030-03-02T01:00+06:00",
+    "detected": "2030-03-05T09:00+06:00",
+    "as_of": "2030-03-12T18:00+06:00"
+  },
+  "regimes": [
+    {
+      "id": "BD-CSA",
+      "country": "Bangladesh",
+      "rule": "CSA 2026 s.9(4) proviso",
+      "zone": "+06:00",
+      "steps": [
+        {"id": "report", "anchor": "detected", "hours": null,
+         "wording": "without delay"}
+      ]
+    },
+    {
+      "id": "BD-BB",
+      "country": "Bangladesh",
+      "rule": "BB CSF clause 8.1.2.1",
+      "zone": "+06:00",
+      "steps": [
+        {"id": "report", "anchor": "occurred", "hours": 72}
+      ]
+    },
+    {
+      "id": "MY",
+      "country": "Malaysia",
+      "rule": "P.U. (A) 220/2024 reg.2",
+      "zone": "+08:00",
+      "steps": [
+        {"id": "notify", "anchor": "detected", "hours": null,
+         "wording": "immediately"},
+        {"id": "particulars", "anchor": "detected", "hours": 6},
+        {"id": "supplement", "anchor": "notify", "hours": 336}
+      ]
+    },
+    {
+      "id": "IN",
+      "country": "India",
+      "rule": "CERT-In direction (ii), 2022",
+      "zone": "+05:30",
+      "steps": [
+        {"id": "report", "anchor": "detected", "hours": 6}
+      ]
+    }
+  ],
+  "sent": [
+    {"regime": "BD-CSA", "step": "report", "at": "2030-03-05T11:00+06:00"},
+    {"regime": "BD-BB", "step": "report", "at": "2030-03-05T15:00+06:00"},
+    {"regime": "MY", "step": "notify", "at": "2030-03-05T12:40+08:00"},
+    {"regime": "MY", "step": "particulars", "at": "2030-03-05T18:30+08:00"},
+    {"regime": "IN", "step": "report", "at": "2030-03-05T14:10+05:30"}
+  ]
+}

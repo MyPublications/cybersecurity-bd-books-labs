@@ -1,0 +1,28 @@
+{
+  "authorisation": {
+    "id": "AUTH-2026-014",
+    "client": "Example Bank PLC (fictional)",
+    "signatory_role": "Chief Information Security Officer",
+    "signatory_controls": ["203.0.113.0/24", "portal.example-bank.test"],
+    "targets": ["203.0.113.0/28", "portal.example-bank.test", "198.51.100.20"],
+    "excluded": ["203.0.113.9"],
+    "window": {
+      "start": "2026-12-01T09:00:00+06:00",
+      "end": "2026-12-05T18:00:00+06:00"
+    },
+    "allowed_techniques": ["port_scan", "vulnerability_scan", "web_app_test", "credential_test"],
+    "prohibited_techniques": ["denial_of_service", "social_engineering", "data_exfiltration"],
+    "data_rules": {"max_records_viewed": 5, "may_retain_personal_data": false}
+  },
+  "actions": [
+    {"id": "A1", "time": "2026-12-01T10:15:00+06:00", "target": "203.0.113.4", "technique": "port_scan", "records_viewed": 0, "personal_data_retained": false},
+    {"id": "A2", "time": "2026-12-02T11:00:00+06:00", "target": "portal.example-bank.test", "technique": "web_app_test", "records_viewed": 3, "personal_data_retained": false},
+    {"id": "A3", "time": "2026-12-02T14:30:00+06:00", "target": "203.0.113.9", "technique": "vulnerability_scan", "records_viewed": 0, "personal_data_retained": false},
+    {"id": "A4", "time": "2026-12-05T13:30:00+00:00", "target": "203.0.113.5", "technique": "credential_test", "records_viewed": 0, "personal_data_retained": false},
+    {"id": "A5", "time": "2026-12-03T10:00:00+06:00", "target": "203.0.113.40", "technique": "port_scan", "records_viewed": 0, "personal_data_retained": false},
+    {"id": "A6", "time": "2026-12-03T15:00:00+06:00", "target": "portal.example-bank.test", "technique": "web_app_test", "records_viewed": 40, "personal_data_retained": true},
+    {"id": "A7", "time": "2026-12-04T16:00:00+06:00", "target": "portal.example-bank.test", "technique": "denial_of_service", "records_viewed": 0, "personal_data_retained": false},
+    {"id": "A8", "time": "2026-12-04T17:00:00+06:00", "target": "203.0.113.6", "technique": "wireless_test", "records_viewed": 0, "personal_data_retained": false},
+    {"id": "A9", "time": "2026-12-05T09:30:00+06:00", "target": "198.51.100.20", "technique": "vulnerability_scan", "records_viewed": 0, "personal_data_retained": false}
+  ]
+}
