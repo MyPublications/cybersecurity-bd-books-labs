@@ -73,7 +73,7 @@ def applicable_regimes(incident: dict, regimes: list[dict]) -> list[dict]:
 
 def deadline_for(incident: dict, regime: dict) -> str:
     if regime["hours"] is None:
-        return "time set by regulations [VERIFY]"
+        return "time set by regulations (none located)"
     start = parse_time(incident[regime["anchor"]])
     due = start + timedelta(hours=regime["hours"])
     return f"{due.isoformat(timespec='minutes')} ({regime['hours']} h from {regime['anchor']})"

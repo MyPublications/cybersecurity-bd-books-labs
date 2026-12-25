@@ -64,7 +64,7 @@ class DeadlineTests(unittest.TestCase):
         }
         self.assertTrue(pl.deadline_for(incident, self.regimes[0]).startswith("2026-12-21T02:10+06:00"))
         self.assertTrue(pl.deadline_for(incident, self.regimes[1]).startswith("2026-12-19T14:00+06:00"))
-        self.assertIn("[VERIFY]", pl.deadline_for(incident, self.regimes[2]))
+        self.assertIn("none located", pl.deadline_for(incident, self.regimes[2]))
 
     def test_naive_timestamp_rejected(self) -> None:
         with self.assertRaises(ValueError):
